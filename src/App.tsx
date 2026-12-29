@@ -22,7 +22,7 @@ function EditorLink() {
   if (!import.meta.env.DEV) return null
   return (
     <a className="editor-link" href="/editor.html" title="Avaa diaeditori (vain kehityspalvelimella)">
-      Muokkaa ✏️
+      Muokkaa
     </a>
   )
 }
@@ -52,6 +52,11 @@ function Presentation() {
     if (route.kind === 'section') setPosition(route.sectionId, route.index)
   }, [route, setPosition])
 
+  // The header scrolls with the slide, so start each new slide at the top.
+  useEffect(() => {
+    if (route.kind === 'section') window.scrollTo(0, 0)
+  }, [route])
+
   const goHome = useCallback(() => setRoute({ kind: 'home' }), [])
 
   const openSection = useCallback(
@@ -66,15 +71,21 @@ function Presentation() {
   )
 
   if (route.kind === 'home') {
+    const done = deck.sections.filter((section) => progress.completed[section.id]).length
+    const total = deck.sections.length
     return (
-      <div className="app">
+      <div className="app workbook">
         <header className="app-header no-print">
           <h1 className="app-title">{deck.title}</h1>
-          <EditorLink />
+          <div className="course-progress">
+            <progress value={done} max={total || 1} aria-label="Edistyminen" />
+            {done === total && total > 0 ? 'Kaikki osiot tehty! 🎉' : `${done} / ${total} osiota tehty`}
+          </div>
         </header>
         <main>
           <HomeView deck={deck} onOpen={openSection} />
         </main>
+        <EditorLink />
       </div>
     )
   }
@@ -112,7 +123,6 @@ function Presentation() {
           {deck.title}
         </a>
         <span className="section-crumb">
-          {section.icon ? `${section.icon} ` : ''}
           {section.title}
         </span>
         <ProgressBar index={route.index} total={total} />
@@ -124,6 +134,7 @@ function Presentation() {
           screen={screen}
           isFirst={isFirst}
           isLast={isLast}
+          contract={section.kind === 'contract'}
           onNext={goNext}
           onPrev={goPrev}
         />

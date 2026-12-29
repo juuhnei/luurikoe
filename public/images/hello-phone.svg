@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 290" fill="none" stroke="#182341" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#ffbe92" stroke="none" d="M56 290a177 177 0 1 1 342 0"/>
+  <path d="M75 42l-6-14m21 12 4-17m11 24 11-11M393 34l-8-12m33 1 4-13m9 31 16-5"/>
+  <path stroke-width="16" d="M161 217Q115 248 115 165M297 206Q355 242 365 171"/>
+  <g transform="rotate(-4 225 180)" stroke-width="5">
+    <rect x="132" y="38" width="172" height="284" rx="33" fill="#2842a7"/>
+    <rect x="143" y="38" width="171" height="284" rx="33" fill="#517afd"/>
+    <rect x="156" y="51" width="145" height="255" rx="22" fill="#edfbff"/>
+    <path fill="#182341" d="M192 52h73q0 17-13 17h-47q-13 0-13-17Z"/>
+    <path stroke="#7889bc" d="M216 59h20"/>
+    <path d="M138 112v17m0 12v17"/>
+    <!-- Raised brow, side glance and reading glasses -->
+    <path stroke-width="7" d="M173 102q15-18 34-8m42 11 31 4"/>
+    <g fill="#182341">
+      <ellipse cx="187" cy="127" rx="5" ry="9"/>
+      <ellipse cx="255" cy="127" rx="5" ry="9"/>
+    </g>
+    <path d="M155 132l15 13m49 4q10-8 19 0m49-5 15-13"/>
+    <path fill="#fff" fill-opacity=".85" d="M166 142h54l-2 17c-2 23-45 24-49 1Zm71 0h54l-3 18c-4 23-47 22-49-1Z"/>
+    <path stroke="#aacaff" stroke-width="3" d="M179 159l9-10m-3 16 13-15m54 10 10-11m-3 16 14-15"/>
+    <path d="M208 198q31 5 48-12m-4-3 9 6"/>
+    <path stroke-width="3" d="M226 207q9 1 15-3"/>
+    <!-- Collar and bow tie -->
+    <path fill="#233962" d="M145 310v-68l26-17 57 16 58-16 26 17v68"/>
+    <path fill="white" d="M171 225l57 16 58-16-58 82Z"/>
+    <path fill="#ff7559" d="M228 242Q173 200 188 264Q194 272 228 251Q264 272 269 264Q283 200 228 242Z"/>
+    <path d="M205 245l14 2m18 0 14-2" stroke-width="3"/>
+    <rect x="218" y="235" width="20" height="22" rx="7" fill="#ffae72"/>
+  </g>
+  <!-- Pencil, with the grip in front of the barrel -->
+  <g transform="rotate(22 368 166)">
+    <rect x="356" y="188" width="24" height="38" rx="6" fill="#ff806c"/>
+    <path fill="#ffc346" d="M356 59l12-38 12 38v137h-24Z"/>
+    <path fill="#ffdfb4" d="M356 59l12-38 12 38-6-4-6 4-6-4Z"/>
+    <path fill="#182341" d="M364 35l4-14 4 14Z"/>
+    <path d="M363 62v130" stroke="#fff1a4" stroke-width="5"/>
+    <path d="M374 61v130" stroke="#d48222" stroke-width="3"/>
+    <rect x="355" y="194" width="26" height="13" rx="3" fill="#bad1ec"/>
+    <g fill="#fffdf5">
+      <rect x="347" y="180" width="41" height="15" rx="7"/>
+      <rect x="341" y="139" width="51" height="44" rx="17"/>
+      <path d="M380 140h-9q-13 0-10 12h19-11q-13 1-8 12h18-9q-13 2-6 13h13"/>
+      <path d="M342 170q-9-25 7-30l15-3q13 2 6 13l-12 5q5 9-2 15"/>
+    </g>
+  </g>
+  <!-- The sheet and its print share the same angle. Fingers sit behind the edge. -->
+  <g transform="rotate(-6 110 148)">
+    <path fill="#fffdf5" d="M96 124q21-10 29 5c7 12 4 32-4 40l-17 1Z"/>
+    <path fill="#fffefa" d="M16 59H110V160Q110 208 106 252Q59 248 12 252Q16 208 16 160Z"/>
+    <path d="M30 78h43" stroke-width="5"/>
+    <g stroke="#8999b1" stroke-width="3">
+      <path d="M30 96h43m-43 10h29M30 127h45m-45 10h34M30 158h39m-39 10h30"/>
+      <path d="M29 189h43m-43 10h31M27 220h43m-44 10h34"/>
+    </g>
+    <path d="M81 99l5 6 11-14m-17 40 5 6 11-14m-18 71 5 6 11-14m-18 39 5 6 11-14" stroke="#e95740"/>
+    <!-- Thumb on the front, cuff at the wrist -->
+    <path fill="#fffdf5" d="M121 145l-20-10c-12-5-19 10-8 16l12 6q0 11 8 14l9-2q7-6 7-18"/>
+    <rect x="103" y="167" width="29" height="13" rx="6" fill="#fffdf5"/>
+  </g>
+</svg>

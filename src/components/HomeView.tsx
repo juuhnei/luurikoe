@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import type { Deck, Section, SectionKind } from '../content/types'
 import { useProgress } from '../state/ProgressContext'
 import { Body } from './TextBlock'
@@ -22,20 +23,42 @@ export function groupSections(sections: Section[]): Group[] {
   return groups.filter((g) => g.sections.length > 0)
 }
 
+const illustrations: Record<string, string> = {
+  '⏰': 'clock', '🧠': 'brain', '🌧️': 'cloud', '💪': 'rocket', '📝': 'exam', '🤝': 'contract',
+}
+
+function Arrow() {
+  return (
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M4 12h16m-7-7 7 7-7 7" />
+    </svg>
+  )
+}
+
 /** The main page: intro text and one card per section with its completion status. */
 export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: string) => void }) {
   const { progress } = useProgress()
-  const doneCount = deck.sections.filter((s) => progress.completed[s.id]).length
-  const allDone = deck.sections.length > 0 && doneCount === deck.sections.length
+  const available = deck.sections.filter((section) => section.screens.length > 0)
+  const unfinished = available.filter((section) => !progress.completed[section.id])
+  const resume = unfinished.find((section) => progress.position[section.id] > 0)
+  const next = resume ?? unfinished[0] ?? available[0]
   const groups = groupSections(deck.sections)
 
   return (
     <div className="home">
       {deck.intro && (
-        <section className="screen-card home-intro">
-          <img className="home-intro-image" src="/images/luuri.svg" alt="" />
+        <section className="home-intro">
+          <img className="home-intro-image" src="/images/hello-phone.svg" alt="" />
           <div className="home-intro-text text-block">
+            <h2>Luuri haltuun!</h2>
             <Body body={deck.intro} />
+            {next && (
+              <button className="btn btn-primary" onClick={() => onOpen(next.id)}>
+                {resume ? 'Jatka' : !unfinished.length ? 'Kertaa' : available.length === unfinished.length ? 'Aloita opiskelu' : 'Seuraava osio'}
+                <Arrow />
+              </button>
+            )}
           </div>
         </section>
       )}
@@ -48,6 +71,7 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
               const done = Boolean(progress.completed[section.id])
               const position = progress.position[section.id] ?? 0
               const started = !done && position > 0
+              const read = done ? 100 : started ? 100 * (position + 1) / section.screens.length : 0
               const status = done
                 ? 'Tehty ✓'
                 : started
@@ -63,8 +87,17 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
                     onClick={() => onOpen(section.id)}
                     disabled={section.screens.length === 0}
                   >
-                    <span className="section-icon" aria-hidden="true">
-                      {section.icon ?? '📘'}
+                    <span
+                      className="section-icon"
+                      aria-hidden="true"
+                      style={{ '--read': `${read}%` } as CSSProperties}
+                    >
+                      {section.icon && illustrations[section.icon] ? (
+                        <svg viewBox="0 0 110 96" fill="none" stroke="currentColor"
+                          strokeWidth="3.3" strokeLinecap="round" strokeLinejoin="round">
+                          <use href={`/images/lessons.svg#${illustrations[section.icon]}`} />
+                        </svg>
+                      ) : section.icon ?? '📘'}
                     </span>
                     <span className="section-body">
                       <span className="section-title">
@@ -78,8 +111,16 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
                     <span
                       className={`section-status${done ? ' done' : started ? ' started' : ''}`}
                     >
+                      {!done && (
+                        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                          fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                          <rect x="7" y="3" width="14" height="14" rx="3" />
+                          <path d="M3 8v10a3 3 0 0 0 3 3h10" />
+                        </svg>
+                      )}
                       {status}
                     </span>
+                    <span className="card-arrow"><Arrow /></span>
                   </button>
                 </li>
               )
@@ -87,9 +128,6 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
           </ol>
         </section>
       ))}
-      <p className={`home-progress${allDone ? ' all-done' : ''}`}>
-        {allDone ? 'Kaikki osiot tehty! 🎉' : `${doneCount} / ${deck.sections.length} osiota tehty`}
-      </p>
       <details className="home-privacy">
         <summary>Tietosuoja</summary>
         <p>

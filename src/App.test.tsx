@@ -116,6 +116,23 @@ afterEach(() => {
 })
 
 describe('Luurikoe end-to-end', () => {
+  it('starts the course and resumes an unfinished section from the intro', () => {
+    if (!deck.intro) return
+    mount()
+    click(container.querySelector('.home-intro button'))
+    expect(window.location.hash).toBe(`#/${deck.sections[0].id}/0`)
+    unmount()
+
+    const section = deck.sections.find((s) => s.screens.length > 1)!
+    const destination = `#/${section.id}/1`
+    window.location.hash = destination
+    mount()
+    click(container.querySelector('a.app-title'))
+    expect(onHome()).toBe(true)
+    click(container.querySelector('.home-intro button'))
+    expect(window.location.hash).toBe(destination)
+  })
+
   it('goes through every section from the main page and marks each one done', () => {
     mount()
     expect(onHome()).toBe(true)

@@ -1,16 +1,31 @@
+/*
+ * Look and feel borrows the visual habits of 2026 social apps: floating glass
+ * bars, a stories-style segmented progress strip, gradient rings around the
+ * section icons, big rounded cards and springy presses. Only the looks are
+ * borrowed: there are no streaks, timers, autoplay or notifications.
+ */
 :root {
-  --bg: #f4f1fb;
+  --bg: #f5f2fd;
   --card: #ffffff;
-  --ink: #2d2a45;
+  --ink: #221f3a;
   --ink-soft: #6b6688;
   --accent: #6c4fe0;
   --accent-dark: #5940bd;
-  --accent-soft: #e9e3ff;
-  --lilac: #9b3fc9;
-  --correct: #1a9e6e;
+  --accent-soft: #ebe5ff;
+  --lilac: #b52fc9;
+  --pink: #ff4f7b;
+  --correct: #12a06d;
   --wrong: #d64550;
-  --radius: 20px;
-  --shadow: 0 6px 24px rgba(45, 42, 69, 0.1);
+  --line: #e6e1f5;
+  --grad: linear-gradient(135deg, #6c4fe0 0%, #c03fd0 55%, #ff4f7b 100%);
+  --grad-soft: linear-gradient(135deg, #efe9ff 0%, #fbe6fa 55%, #ffe8ee 100%);
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.9);
+  --radius: 24px;
+  --shadow: 0 10px 30px rgba(52, 38, 120, 0.1);
+  --shadow-lift: 0 16px 40px rgba(52, 38, 120, 0.16);
+  --glow: 0 8px 22px rgba(192, 63, 208, 0.35);
+  --spring: cubic-bezier(0.2, 0.9, 0.3, 1.25);
   --card-max: 880px;
 }
 
@@ -25,79 +40,114 @@ body {
 }
 
 body {
-  background: var(--bg);
+  min-height: 100vh;
+  background-color: var(--bg);
+  /* Soft colour blobs behind everything. */
+  background-image:
+    radial-gradient(70vmax 60vmax at 0% 0%, rgba(108, 79, 224, 0.2), transparent 60%),
+    radial-gradient(60vmax 50vmax at 100% 8%, rgba(255, 79, 123, 0.15), transparent 60%),
+    radial-gradient(70vmax 60vmax at 85% 100%, rgba(255, 176, 64, 0.14), transparent 60%);
+  background-attachment: fixed;
   color: var(--ink);
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   font-size: 18px;
   line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
 }
 
 .app {
   max-width: var(--card-max);
   margin: 0 auto;
-  padding: 16px 16px 48px;
+  padding: 10px 14px 40px;
 }
 
-/* Header */
+/* Header: a floating glass bar that stays at the top. */
 .app-header {
+  position: sticky;
+  top: 10px;
+  z-index: 20;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
-  padding: 8px 4px 16px;
+  gap: 8px 14px;
+  margin-bottom: 16px;
+  padding: 10px 18px;
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow: 0 6px 20px rgba(52, 38, 120, 0.08);
 }
 
 .app-title {
   margin: 0;
-  font-size: 1.3rem;
-  font-weight: 800;
+  font-size: 1.35rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
   color: var(--accent);
-  letter-spacing: 0.02em;
 }
 
-.progress {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex: 1;
-}
-
-.progress-track {
-  flex: 1;
-  height: 10px;
-  background: var(--accent-soft);
-  border-radius: 999px;
-  overflow: hidden;
-}
-
-.progress-fill {
-  height: 100%;
-  background: var(--accent);
-  border-radius: 999px;
-  transition: width 0.35s ease;
-}
-
-.progress-text {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--ink-soft);
-  white-space: nowrap;
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .app-title {
+    background: var(--grad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
 }
 
 a.app-title {
   text-decoration: none;
 }
 
-a.app-title:hover {
-  text-decoration: underline;
-}
-
 .section-crumb {
-  font-weight: 700;
+  flex: 1;
+  min-width: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
   color: var(--ink-soft);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 40%;
+}
+
+/* Stories-style progress: one segment per slide, on its own row. */
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 0 100%;
+  order: 5;
+}
+
+.progress-segments {
+  display: flex;
+  flex: 1;
+  gap: 3px;
+}
+
+.progress-seg {
+  flex: 1;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(108, 79, 224, 0.18);
+  transition: background-color 0.3s ease;
+}
+
+.progress-seg.done {
+  background: var(--accent);
+}
+
+.progress-seg.current {
+  background: var(--pink);
+}
+
+.progress-text {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--ink-soft);
+  white-space: nowrap;
 }
 
 .editor-link {
@@ -117,7 +167,7 @@ a.app-title:hover {
 @keyframes fadeSlideIn {
   from {
     opacity: 0;
-    transform: translateX(24px);
+    transform: translateY(26px) scale(0.98);
   }
   to {
     opacity: 1;
@@ -126,7 +176,7 @@ a.app-title:hover {
 }
 
 .screen {
-  animation: fadeSlideIn 0.35s ease;
+  animation: fadeSlideIn 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .screen-card {
@@ -155,9 +205,11 @@ a.app-title:hover {
 }
 
 .text-block h2 {
-  margin: 0 0 10px;
-  font-size: 1.55rem;
-  line-height: 1.25;
+  margin: 0 0 12px;
+  font-size: 1.7rem;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 
 .text-block p,
@@ -167,6 +219,10 @@ a.app-title:hover {
 
 .text-block ul {
   padding-left: 1.3em;
+}
+
+.text-block li::marker {
+  color: var(--lilac);
 }
 
 .text-block p + p,
@@ -183,20 +239,46 @@ a.app-title:hover {
 .home {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  animation: fadeSlideIn 0.35s ease;
+  gap: 22px;
+  animation: fadeSlideIn 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+@keyframes floaty {
+  0%,
+  100% {
+    transform: rotate(-6deg) translateY(0);
+  }
+  50% {
+    transform: rotate(-3deg) translateY(-6px);
+  }
+}
+
+/* Hero card: full gradient, white text. */
 .home-intro {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
+  background: var(--grad);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  box-shadow: var(--glow);
+}
+
+.home-intro .lilac {
+  color: #ffe98f;
 }
 
 .home-intro-image {
   flex: 0 0 auto;
-  width: 72px;
+  width: 84px;
   height: auto;
+  padding: 10px;
+  border-radius: 26px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(34, 31, 58, 0.25);
+  animation: floaty 5s ease-in-out infinite;
 }
 
 .home-intro-text {
@@ -210,17 +292,19 @@ a.app-title:hover {
 }
 
 .home-group-heading {
-  margin: 0;
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--accent-dark);
+  margin: 0 4px;
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
 }
 
 .home-divider {
   width: 100%;
-  margin: 6px 0;
+  margin: 2px 0;
   border: none;
-  border-top: 2px solid var(--accent-soft);
+  border-top: 2px solid rgba(108, 79, 224, 0.12);
 }
 
 .section-list {
@@ -241,7 +325,7 @@ a.app-title:hover {
   align-items: center;
   gap: 14px;
   width: 100%;
-  min-height: 84px;
+  min-height: 92px;
   padding: 16px 18px;
   border: 2px solid transparent;
   border-radius: var(--radius);
@@ -251,16 +335,22 @@ a.app-title:hover {
   font: inherit;
   text-align: left;
   cursor: pointer;
-  transition: transform 0.1s ease, border-color 0.15s ease;
+  transition:
+    transform 0.25s var(--spring),
+    box-shadow 0.2s ease,
+    border-color 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
-.section-card:hover:not(:disabled) {
-  border-color: var(--accent-soft);
+@media (hover: hover) {
+  .section-card:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lift);
+  }
 }
 
 .section-card:active:not(:disabled) {
-  transform: scale(0.98);
+  transform: scale(0.96);
 }
 
 .section-card:disabled {
@@ -272,10 +362,26 @@ a.app-title:hover {
   border-color: var(--correct);
 }
 
+/* Icon inside a gradient ring, like an unopened story; green once done. */
 .section-icon {
   flex: 0 0 auto;
-  font-size: 2rem;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 3px solid transparent;
+  border-radius: 50%;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    var(--grad) border-box;
+  font-size: 1.7rem;
   line-height: 1;
+}
+
+.section-card.done .section-icon {
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(var(--correct), var(--correct)) border-box;
 }
 
 .section-body {
@@ -287,9 +393,10 @@ a.app-title:hover {
 }
 
 .section-title {
-  font-weight: 800;
-  font-size: 1.1rem;
-  line-height: 1.25;
+  font-weight: 900;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
 }
 
 .section-desc {
@@ -299,35 +406,61 @@ a.app-title:hover {
 
 .section-status {
   flex: 0 0 auto;
-  padding: 4px 10px;
+  padding: 5px 11px;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent-dark);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   white-space: nowrap;
 }
 
 .section-status.done {
-  background: #dff5ec;
-  color: var(--correct);
+  background: #dcf6ea;
+  color: #0b7a52;
 }
 
 .section-status.started {
-  background: #fff3d6;
+  background: #fff1cf;
   color: #8a5a00;
 }
 
+/* The exam is the main goal: a filled gradient card. */
+.home-group-exam .section-card {
+  background: var(--grad);
+  color: #fff;
+  box-shadow: var(--glow);
+}
+
+.home-group-exam .section-desc {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.home-group-exam .section-icon {
+  border-color: rgba(255, 255, 255, 0.85);
+  background: #fff;
+}
+
+.home-group-exam .section-status:not(.done):not(.started) {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+
 .home-progress {
+  align-self: center;
   margin: 0;
-  text-align: center;
-  font-weight: 700;
+  padding: 8px 18px;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  background: var(--glass);
+  font-size: 0.95rem;
+  font-weight: 800;
   color: var(--ink-soft);
 }
 
 .home-progress.all-done {
-  font-size: 1.2rem;
-  color: var(--correct);
+  font-size: 1.15rem;
+  color: #0b7a52;
 }
 
 .home-privacy {
@@ -547,62 +680,73 @@ a.app-title:hover {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 48px;
-  padding: 10px 22px;
+  min-height: 50px;
+  padding: 10px 24px;
   border: none;
   border-radius: 999px;
   font: inherit;
-  font-weight: 700;
+  font-weight: 800;
   cursor: pointer;
   text-decoration: none;
-  transition: transform 0.1s ease, background-color 0.15s ease, color 0.15s ease;
+  transition:
+    transform 0.25s var(--spring),
+    box-shadow 0.2s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
 .btn:active {
-  transform: scale(0.97);
+  transform: scale(0.94);
+}
+
+.btn:focus-visible,
+.section-card:focus-visible,
+.text-answer:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .btn-primary {
-  background: var(--accent);
+  background: var(--grad);
   color: #fff;
+  box-shadow: var(--glow);
 }
 
-.btn-primary:hover:not(:disabled) {
-  background: var(--accent-dark);
+@media (hover: hover) {
+  .btn-primary:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(192, 63, 208, 0.45);
+  }
 }
 
 .btn-primary:disabled {
-  opacity: 0.45;
+  background: #cfcadf;
+  box-shadow: none;
   cursor: not-allowed;
 }
 
 .btn-ghost {
   background: transparent;
-  color: var(--accent);
+  color: var(--accent-dark);
 }
 
 .btn-ghost:hover {
   background: var(--accent-soft);
 }
 
-.btn-reveal {
-  background: var(--accent-soft);
-  color: var(--accent-dark);
-  align-self: flex-start;
-}
-
+.btn-reveal,
 .btn-link {
-  background: var(--accent-soft);
+  background: var(--grad-soft);
   color: var(--accent-dark);
   align-self: flex-start;
 }
 
 .reveal-content {
-  background: var(--accent-soft);
-  border-radius: var(--radius);
+  background: var(--grad-soft);
+  border-radius: 20px;
   padding: 18px 20px;
-  animation: fadeSlideIn 0.3s ease;
+  animation: fadeSlideIn 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 /* Questions */
@@ -612,45 +756,84 @@ a.app-title:hover {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
 }
 
 .question-prompt {
   padding: 0;
-  font-weight: 700;
-  font-size: 1.1rem;
+  font-weight: 900;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
 }
 
 .options {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .option {
-  background: var(--bg);
+  position: relative;
+  min-height: 58px;
+  padding: 14px 48px 14px 18px;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
   color: var(--ink);
-  border: 2px solid transparent;
   text-align: left;
   justify-content: flex-start;
-  font-weight: 600;
+  font-weight: 700;
+  line-height: 1.3;
 }
 
-.option:hover {
-  border-color: var(--accent-soft);
+@media (hover: hover) {
+  .option:hover {
+    border-color: var(--accent);
+  }
 }
 
+/* Chosen answer: gradient border, soft fill and a tick. */
 .option.selected {
-  background: var(--accent-soft);
-  border-color: var(--accent);
+  border-color: transparent;
+  background:
+    var(--grad-soft) padding-box,
+    var(--grad) border-box;
   color: var(--accent-dark);
+}
+
+@keyframes pop {
+  from {
+    transform: translateY(-50%) scale(0);
+  }
+  to {
+    transform: translateY(-50%) scale(1);
+  }
+}
+
+.option.selected::after {
+  content: '✓';
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 900;
+  transform: translateY(-50%);
+  animation: pop 0.3s var(--spring);
 }
 
 .text-answer {
   width: 100%;
-  border: 2px solid var(--accent-soft);
-  border-radius: 14px;
-  padding: 12px 14px;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  padding: 14px 16px;
   font: inherit;
   color: var(--ink);
   resize: vertical;
@@ -661,18 +844,34 @@ a.app-title:hover {
   border-color: var(--accent);
 }
 
-/* Navigation */
+/* Navigation: a floating glass bar that stays within thumb reach. */
 .nav {
+  position: sticky;
+  bottom: 12px;
+  z-index: 10;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 20px;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 8px;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow: 0 8px 26px rgba(52, 38, 120, 0.14);
+}
+
+.nav .btn-primary {
+  min-width: 46%;
 }
 
 .nav-hint {
-  margin: 10px 0 0;
-  text-align: right;
+  margin: 12px 0 0;
+  text-align: center;
   font-size: 0.9rem;
+  font-weight: 700;
   color: var(--ink-soft);
 }
 
@@ -753,4 +952,19 @@ a.app-title:hover {
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 24px;
+}
+
+/* Calm version for anyone who has asked the device for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Copy / PDF buttons under the contract; the gap keeps them clear of the corner logo. */
+.contract-actions {
+  margin-bottom: 18px;
 }

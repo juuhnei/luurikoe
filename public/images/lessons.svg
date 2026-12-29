@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="clock" viewBox="0 0 110 96">
+    <g transform="rotate(-12 55 48)">
+      <path d="M37 73l-6 12m42-12 6 12M55 16V9m-6 0h12"/>
+      <path fill="#ff8567" d="M17 29C5 12 30-2 40 12Zm76 0C105 12 80-2 70 12Z"/>
+      <circle cx="55" cy="50" r="34" fill="#ff8567"/>
+      <circle cx="55" cy="50" r="27" fill="#ffffff"/>
+      <path d="M55 30v3m20 17h-3M55 70v-3M35 50h3m17-12v12l11 6"/>
+      <circle cx="55" cy="50" r="2" fill="#182341"/>
+    </g>
+    <path d="M85 9l4-6m3 13 9-3M9 49l-6 2m9 6-5 5"/>
+  </symbol>
+  <symbol id="brain" viewBox="0 0 110 96">
+    <g transform="rotate(9 55 48)">
+      <path fill="#b5bcff" d="M55 19C51 6 31 9 30 23Q17 23 18 39C5 46 8 63 22 66Q22 80 37 78Q49 91 55 77Q63 91 75 78Q90 78 89 64Q109 51 92 38Q92 20 80 22C79 8 60 5 55 19Z"/>
+      <path d="M55 19v58M30 23q-1 9 8 10M18 39q12-4 14 8m-10 19q0-9 10-10m5 22q-5-11 6-15m12-10q-11 1-12-10m12-10q10 1 11-7m14-4q-9 5-6 13m18 3q-12-3-15 9m12 17q-2-9-12-8m-2 22q6-10-7-13M55 58q13-2 11-13"/>
+    </g>
+    <path d="M15 16l-6-6m13 1-2-7m74 71 8 3m-14 3 4 7"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 110 96">
+    <path fill="#92bbff" d="M21 62C-2 57 4 29 24 30C29 3 68 2 74 28Q92 21 94 39C109 44 103 62 90 62Z"/>
+    <path fill="white" d="M21 54C-2 44 12 20 30 26C35 2 71 7 74 31C98 23 108 54 87 54Z"/>
+    <path d="M40 36v3m22-3v3m-16 7q5-6 10 0"/>
+    <path fill="#507aff" d="M33 69q3 19-8 15-8-4 8-15Zm27 4q3 19-8 15-8-4 8-15Zm26-5q3 19-8 15-8-4 8-15Z"/>
+    <path d="M85 15l4-8m4 15 9-3"/>
+  </symbol>
+  <symbol id="rocket" viewBox="0 0 110 96">
+    <path fill="#ff8666" d="M42 35Q20 30 13 56L36 54M69 56Q75 79 46 85L48 62Z"/>
+    <path fill="#fff" d="M30 51Q56 5 94 8Q95 48 48 68Z"/>
+    <path fill="#ff8666" d="M67 14Q80 7 94 8Q95 22 89 34Z"/>
+    <circle cx="63" cy="38" r="10" fill="#83a8ff"/>
+    <path fill="#ffb434" d="M27 60Q15 63 11 89Q34 84 39 72Z"/>
+    <path d="M29 72l-6 5M24 13v13m-7-6h14m57 39v14m-7-7h14"/>
+  </symbol>
+  <symbol id="exam" viewBox="0 0 110 96">
+    <g transform="rotate(-10 55 48)">
+      <rect x="22" y="12" width="60" height="77" rx="8" fill="#83a8ff"/>
+      <rect x="29" y="20" width="46" height="61" rx="3" fill="white"/>
+      <rect x="39" y="7" width="25" height="16" rx="5" fill="#a5beff"/>
+      <path d="M37 36l4 4 7-8m-11 19 4 4 7-8m7-11h12M55 51h9M37 68h19"/>
+    </g>
+    <path fill="#ff8268" d="M62 79l1-15 26-36 11 8-26 36Z"/>
+    <path d="M63 64l11 8"/>
+  </symbol>
+  <symbol id="contract" viewBox="0 0 110 96">
+    <g transform="rotate(9 55 48)">
+      <path fill="white" d="M25 9h43l17 17v61H25Z"/>
+      <path fill="#abcfff" d="M68 9v17h17Z"/>
+      <path d="M36 28h19M36 40h36M36 51h25M36 73q13-25 11-7t13 1"/>
+      <path fill="#ff8268" d="M82 84Q52 64 69 56Q76 53 82 61Q91 50 99 59Q106 69 82 84Z"/>
+    </g>
+  </symbol>
+</svg>

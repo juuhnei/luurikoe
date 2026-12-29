@@ -1,0 +1,312 @@
+/* Learner theme. The editor keeps its own layout and palette. */
+:root {
+  --bg: #faf9f7;
+  --ink: #172033;
+  --ink-soft: #566178;
+  --accent: #285be1;
+  --accent-dark: #1847bd;
+  --accent-soft: #edf2ff;
+  --pink: var(--accent);
+  --lilac: var(--accent-dark);
+  --line: #e0e5ee;
+  --grad: linear-gradient(var(--accent), var(--accent));
+  --grad-soft: linear-gradient(var(--accent-soft), var(--accent-soft));
+  --shadow: 0 3px 12px #17203306;
+  --shadow-lift: 0 8px 26px #17203312;
+  --glow: none;
+  --radius: 22px;
+}
+
+body {
+  background: var(--bg);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app { padding: 18px 20px 40px }
+.workbook { max-width: 1140px; padding-top: 0 }
+.nav, .screen-card {
+  background: white;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.app-header {
+  position: static;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  padding: 6px 0 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.workbook .app-header {
+  padding: 22px 0;
+  margin: 0;
+  justify-content: space-between;
+}
+
+.app-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: none;
+  color: var(--ink);
+  -webkit-text-fill-color: currentColor;
+  letter-spacing: -.055em;
+  line-height: 1;
+}
+
+.app-title::before {
+  content: '';
+  width: 1.24em;
+  height: 1.38em;
+  background: url('/images/phone-mark.svg') center / contain no-repeat;
+}
+
+.workbook .app-title { font-size: 2rem }
+.workbook .editor-link { display: block; width: fit-content }
+.course-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: .96rem;
+  font-weight: 750;
+}
+
+.course-progress progress {
+  appearance: none;
+  width: clamp(80px, 14vw, 170px);
+  height: 7px;
+  border: none;
+  border-radius: 20px;
+  background: #dce2ed;
+  overflow: hidden;
+}
+
+progress::-webkit-progress-bar { background: #dce2ed }
+progress::-webkit-progress-value { background: var(--accent) }
+progress::-moz-progress-bar { background: var(--accent) }
+
+.home {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 20px;
+}
+
+.home-intro, .home-group-study, .home-privacy { grid-column: 1 / -1 }
+.home-intro {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 5%;
+  background: linear-gradient(110deg, #fff4e5 10%, #ffe1cd 95%);
+  color: var(--ink);
+  border: 1px solid #f3d9c7;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  font-size: 1.07rem;
+  line-height: 1.47;
+  font-weight: 450;
+}
+
+.home-intro-image {
+  position: absolute;
+  bottom: 0;
+  right: 2%;
+  width: 44%;
+  max-height: 100%;
+  padding: 0;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  animation: none;
+}
+
+.home-intro-text { width: 55% }
+.home-intro-text p { color: #34425e }
+.app-title, .home-intro-text h2 { font-weight: 800 }
+.home-intro-text h2 {
+  font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  letter-spacing: -.055em;
+  margin-bottom: 12px;
+}
+
+.home-intro .lilac { color: var(--accent-dark) }
+.home-intro .btn { margin-top: 22px; gap: 18px }
+.btn-primary {
+  border: none;
+  border-radius: 999px;
+  font-weight: 650;
+}
+
+.btn-primary:disabled { color: var(--ink-soft); background: #e2e6ee }
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-dark);
+  box-shadow: var(--shadow);
+}
+
+.home-group { gap: 16px }
+.home-group-heading {
+  font-size: 1.55rem;
+  font-weight: 750;
+  letter-spacing: -.035em;
+  text-transform: none;
+  color: var(--ink);
+  margin: 6px 0 0;
+}
+
+.home-divider { display: none }
+.section-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  flex: 1;
+}
+
+.section-card, .home-group-exam .section-card {
+  display: grid;
+  grid-template-columns: 76px 1fr auto;
+  grid-template-areas: 'icon body arrow' 'icon status arrow';
+  gap: 6px 16px;
+  padding: 20px;
+  height: 100%;
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.home-group-study .section-card {
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 'icon arrow' 'body body' 'status status';
+  grid-template-rows: auto 1fr auto;
+  gap: 12px 4px;
+}
+
+.home-group-study li:nth-child(4n+1), .home-group-contract {
+  --icon-bg: #ffebe3;
+  --ring: #ffb79b;
+}
+
+.home-group-study li:nth-child(4n), .home-group-exam {
+  --icon-bg: #fff3d4;
+  --ring: #f5ca70;
+}
+
+.home-group-exam .section-card {
+  --status-color: #ffce72;
+  background: #192e59;
+  color: white;
+  border-color: #192e59;
+}
+
+.home-group-exam .section-card :is(.section-desc, .section-status) { color: #e0e9ff }
+.home-group-exam .card-arrow { background: #ffce72; color: var(--ink) }
+
+/* Each lesson thumbnail shows how far the learner has read. */
+.section-card .section-icon, .section-card.done .section-icon {
+  grid-area: icon;
+  grid-template-columns: minmax(0, 1fr);
+  width: min(100%, 74px);
+  height: auto;
+  aspect-ratio: 1;
+  border: 0;
+  padding: 5px;
+  background:
+    linear-gradient(var(--icon-bg, #edf2ff), var(--icon-bg, #edf2ff)) content-box,
+    linear-gradient(white, white) padding-box;
+  font-size: 2rem;
+  color: #1d376c;
+  position: relative;
+}
+
+.section-icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: conic-gradient(var(--accent) var(--read), var(--ring, #cfddff) 0);
+  mask: radial-gradient(closest-side, transparent calc(100% - 3px), black calc(100% - 2px));
+}
+
+.section-icon svg { width: 76% }
+.section-body { grid-area: body; align-self: start; gap: 5px }
+.section-title { font-size: 1.24rem; font-weight: 730; letter-spacing: -.03em }
+.section-card .section-desc { font-size: .94rem; line-height: 1.4; color: var(--ink-soft) }
+.section-card .section-status {
+  grid-area: status;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: start;
+  padding: 0;
+  font-size: .83rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  background: none;
+}
+
+.section-card .section-status:is(.started,.done) { color: var(--status-color, var(--accent-dark)) }
+.card-arrow {
+  grid-area: arrow;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  color: var(--ink-soft);
+  background: var(--bg);
+}
+
+.home-group-study .card-arrow { align-self: start }
+
+@media (hover: hover) {
+  .home .section-card:hover:not(:disabled) { box-shadow: var(--shadow-lift) }
+  .section-card:hover .card-arrow { background: var(--accent); color: white }
+}
+
+.progress-seg { background: #dce3f2; height: 4px }
+.progress-seg.done { background: #91adf5 }
+.nav { border-radius: 999px; box-shadow: var(--shadow-lift) }
+.option.selected { border-color: var(--accent); background: var(--accent-soft) }
+
+@media (max-width: 950px) {
+  .home-group-study .section-list:not(.single) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .home-intro { padding: 28px; font-size: 1rem }
+  .home-intro-text { width: 58% }
+  .home-intro-image { right: 0 }
+  .section-card, .home-group-exam .section-card { grid-template-columns: 56px 1fr auto; gap: 8px; padding: 16px }
+  .home-group-study .section-card { grid-template-columns: 1fr auto }
+}
+
+@media (max-width: 720px) {
+  .app { padding-inline: 14px }
+  .workbook .app-header { padding: 16px 0; gap: 6px }
+  .workbook .app-title { font-size: 1.5rem }
+  .course-progress { font-size: .78rem; flex-direction: column-reverse; gap: 3px }
+  .course-progress progress { width: 100%; height: 6px }
+  .home { grid-template-columns: minmax(0, 1fr); gap: 16px }
+  .home-intro { padding: 22px 20px 24px; border-radius: 21px }
+  .home-intro-text { width: 100% }
+  .home-intro-text h2 { font-size: clamp(1.9rem,8vw,2.5rem) }
+  .home-intro .btn { margin-top: 46px }
+  .home-intro-image { width: 42%; max-width: 184px }
+  .home-intro .btn { gap: 6px; padding: 8px 13px; font-size: .93rem }
+  .home-group { gap: 10px }
+  .home-group-heading { font-size: 1.5rem }
+  .section-list { gap: 14px }
+  .home-group-study .section-card { padding: 13px; border-radius: 18px }
+  .section-title { font-size: 1.12rem }
+  .section-card .section-icon, .section-card.done .section-icon { max-width: 54px }
+  .section-card .section-desc { font-size: .85rem }
+  .section-card .section-status { font-size: .75rem; white-space: normal }
+  .card-arrow { width: 29px }
+  .card-arrow svg { width: 17px }
+  .screen-card { padding: 20px 16px }
+  .nav .btn { padding-inline: 12px; font-size: 1rem }
+}
+
+@media (max-width: 370px) {
+  .home-group-study .section-list:not(.single) { grid-template-columns: 1fr }
+  .home-intro-image { width: 34% }
+  .home-intro .btn { padding-inline: 8px; font-size: .85rem }
+}

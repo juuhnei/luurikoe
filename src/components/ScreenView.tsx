@@ -2,6 +2,7 @@ import type { Screen } from '../content/types'
 import { screenQuestions } from '../content/utils'
 import { useAnswers } from '../state/AnswersContext'
 import { isAnswered } from '../state/answersReducer'
+import { ContractActions } from './ContractActions'
 import { Slide } from './Slide'
 
 interface Props {
@@ -10,11 +11,13 @@ interface Props {
   isFirst: boolean
   /** Last slide of its section: "next" finishes the section. */
   isLast: boolean
+  /** A contract slide gets "copy all" and "save as PDF" buttons under it. */
+  contract?: boolean
   onNext: () => void
   onPrev: () => void
 }
 
-export function ScreenView({ screen, isFirst, isLast, onNext, onPrev }: Props) {
+export function ScreenView({ screen, isFirst, isLast, contract, onNext, onPrev }: Props) {
   const { answers } = useAnswers()
   const questions = screenQuestions(screen)
   const allAnswered = questions.every((q) => isAnswered(answers[q.id]))
@@ -46,6 +49,7 @@ export function ScreenView({ screen, isFirst, isLast, onNext, onPrev }: Props) {
       ) : (
         <div className="screen-card">
           <Slide screen={screen} />
+          {contract && <ContractActions screen={screen} />}
         </div>
       )}
       <nav className="nav no-print">
