@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Some ei ole totta",
+    "body": "Somessa jokainen valitsee itse, mitä elämästään näyttää. Harva julkaisee kuvaa tylsästä hetkistä esimerkiksi kotona. Sen sijaan julkaistaan lomamatkat, juhlat ja onnistumiset. Tylsiä ja huonoja hetkiä on kaikilla, mutta somessa niitä ei näe.\n\nJulkaistu kuvakaan ei ole sellaisenaan totta. Yhtä kuvaa varten voidaan ottaa kymmeniä otoksia, ja niistä julkaistaan vain paras. Kuvaan lisätään filtteri, ihoa tasoitetaan, vartaloa kavennetaan ja tausta siistitään. Julkkiksilla ja vaikuttajilla on usein kuvaajia ja muokkaajia, joiden työ on saada kuvat näyttämään täydellisiltä.\n\nSiksi itsensä vertaaminen someen on aina epäreilua. Vertaat omaa tavallista arkeasi muiden parhaisiin hetkiin, joita on vielä muokattu. Tykkäykset ja seuraajamäärät eivät kerro, kuinka arvokas tai onnellinen joku on. Ne kertovat lähinnä, kuinka paljon aikaa hän on käyttänyt someen.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-03",
+      "prompt": "Millä keinoilla pelit saavat pelaamaan joka päivä? Valitse kaikki, jotka tunnistat.",
+      "options": [
+        "Päivittäiset palkinnot",
+        "Putket, jotka katkeavat, jos jätät päivän välistä",
+        "Peli loppuu nopeasti kesken",
+        "Kilpailut, joissa on kiire ennen määräaikaa"
+      ],
+      "multi": true
+    }
+  ]
+}

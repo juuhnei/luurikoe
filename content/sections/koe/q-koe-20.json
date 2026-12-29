@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-20",
+      "prompt": "Näet videon, jossa tunnettu julkkis lupaa ilmaista rahaa kaikille, jotka klikkaavat linkkiä. Video näyttää aivan aidolta. Mitä ajattelet?",
+      "options": [
+        "Se on varmasti totta, koska näen hänet itse puhumassa",
+        "Aidon näköisen videon voi tehdä tekoälyllä, joten en klikkaa ja kysyn aikuiselta",
+        "Jaan videon kavereille, jotta hekin saavat rahaa"
+      ]
+    }
+  ]
+}

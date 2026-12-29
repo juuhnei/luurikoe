@@ -1,0 +1,12 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "text-question",
+      "id": "omin-sanoin",
+      "prompt": "Kerro omin sanoin: milloin puhelin kannattaa laittaa kokonaan pois?",
+      "placeholder": "Kirjoita vastauksesi tähän…"
+    }
+  ]
+}

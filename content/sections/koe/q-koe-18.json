@@ -1,0 +1,12 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "text-question",
+      "id": "koe-18",
+      "prompt": "Somessa näkyvät yleensä vain parhaat palat. Miksi itsensä vertaaminen someen on epäreilua?",
+      "placeholder": "Kirjoita vastauksesi tähän…"
+    }
+  ]
+}

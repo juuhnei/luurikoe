@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-08",
+      "prompt": "Miten Suomessa pitää merkitä somejulkaisu, josta vaikuttaja on saanut maksun?",
+      "options": [
+        "Sitä ei tarvitse merkitä mitenkään",
+        "Esimerkiksi sanoilla mainos tai kaupallinen yhteistyö",
+        "Julkaisuun lisätään sydän-emoji"
+      ]
+    }
+  ]
+}

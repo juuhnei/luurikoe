@@ -1,0 +1,17 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-24",
+      "prompt": "Mikä on useimpien somesovellusten ikäraja?",
+      "options": [
+        "7 vuotta",
+        "10 vuotta",
+        "13 vuotta",
+        "18 vuotta"
+      ]
+    }
+  ]
+}

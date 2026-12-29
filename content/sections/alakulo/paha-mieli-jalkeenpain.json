@@ -1,0 +1,23 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Paha mieli tulee vasta jälkeenpäin",
+    "body": "Selaamisessa on outo piirre: se tuntuu hyvältä juuri niin kauan kuin sitä tekee. Ruudulla tapahtuu koko ajan jotain, eikä ehdi huomata, miltä itsestä tuntuu.\n\nPaha mieli tulee vasta, kun lopetat. Silloin voi huomata olevansa:\n- **kateellinen** siitä, mitä muilla on\n- **yksinäinen**, vaikka katseli juuri muiden elämää\n- **kärttyinen** ilman selvää syytä\n\nSiksi lopettaminen on niin vaikeaa: niin kauan kuin selaat, ikävä olo pysyy poissa. Helpoin tapa päästä siitä eroon on avata puhelin uudestaan, ja kierre on valmis.\n\n**Kokeile itse:** kun seuraavan kerran lopetat selaamisen, pysähdy hetkeksi ja mieti, miltä sinusta tuntuu. Onko olo parempi vai huonompi kuin ennen kuin aloitit?",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "reveal",
+      "buttonLabel": "Näytä vinkki 💡",
+      "content": [
+        {
+          "type": "text",
+          "body": "Huono olo lopettamisen jälkeen ei tarkoita, että pitäisi jatkaa selaamista. Se menee ohi nopeammin, kun teet jotain muuta: lähdet ulos, liikut tai juttelet jonkun kanssa."
+        }
+      ]
+    }
+  ]
+}

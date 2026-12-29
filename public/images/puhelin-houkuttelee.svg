@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a59"/><stop offset=".5" stop-color="#7b4dff"/><stop offset="1" stop-color="#1fb6ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset=".55" stop-color="#9b84ff" stop-opacity=".45"/><stop offset="1" stop-color="#9b84ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="scr"><rect x="362" y="42" width="236" height="516" rx="34"/></clipPath>
+  </defs>
+
+  <rect width="960" height="600" rx="20" fill="#f7f7f9"/>
+
+  <!-- Hehku -->
+  <ellipse cx="480" cy="300" rx="200" ry="320" fill="url(#glow)"/>
+
+  <!-- Äänet -->
+  <g fill="none" stroke="#6c4fd8" stroke-width="2.4" stroke-linecap="round">
+    <path d="M620 98 a14 14 0 0 1 0 24"/>
+    <path d="M630 90 a24 24 0 0 1 0 40"/>
+    <path d="M640 82 a34 34 0 0 1 0 56" opacity=".6"/>
+  </g>
+
+  <!-- Värinä -->
+  <g fill="none" stroke="#6c4fd8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="336,440 328,450 336,460 328,470 336,480 328,490 336,500"/>
+    <polyline points="322,452 316,460 322,468 316,476 322,484" opacity=".55"/>
+    <polyline points="624,440 632,450 624,460 632,470 624,480 632,490 624,500"/>
+    <polyline points="638,452 644,460 638,468 644,476 638,484" opacity=".55"/>
+  </g>
+
+  <!-- ===== PUHELIN ===== -->
+  <rect x="350" y="30" width="260" height="540" rx="44" fill="#1c1b22"/>
+  <g clip-path="url(#scr)">
+    <rect x="362" y="42" width="236" height="516" fill="url(#wall)"/>
+    <circle cx="560" cy="120" r="80" fill="#ffffff" opacity=".08"/>
+    <circle cx="400" cy="470" r="110" fill="#ffffff" opacity=".07"/>
+  </g>
+  <rect x="452" y="50" width="56" height="16" rx="8" fill="#1c1b22"/>
+
+  <!-- Lukitus, päivä ja kello -->
+  <rect x="474" y="76" width="12" height="9" rx="2" fill="#fff"/>
+  <path d="M476.5 76 v-3 a3.5 3.5 0 0 1 7 0 v3" fill="none" stroke="#fff" stroke-width="1.6"/>
+  <text x="480" y="106" font-size="11" font-weight="600" fill="#fff" text-anchor="middle" opacity=".9">Sunnuntai 11. lokakuuta</text>
+  <text x="480" y="156" font-size="52" font-weight="700" fill="#fff" text-anchor="middle">22:07</text>
+
+  <!-- Liikkuva widget -->
+  <rect x="376" y="174" width="208" height="44" rx="14" fill="#000" opacity=".28"/>
+  <circle cx="398" cy="196" r="13" fill="none" stroke="#ffd34d" stroke-width="1.5" opacity=".35"/>
+  <circle cx="398" cy="196" r="9" fill="none" stroke="#ffd34d" stroke-width="1.5" opacity=".7"/>
+  <circle cx="398" cy="196" r="5" fill="#ffd34d"/>
+  <text x="418" y="192" font-size="10" font-weight="700" fill="#fff">Palkinto odottaa!</text>
+  <rect x="418" y="199" width="140" height="5" rx="2.5" fill="#fff" opacity=".3"/>
+  <rect x="418" y="199" width="110" height="5" rx="2.5" fill="#ffd34d"/>
+  <g stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".8">
+    <line x1="566" y1="190" x2="574" y2="190"/><line x1="568" y1="196" x2="578" y2="196"/><line x1="566" y1="202" x2="574" y2="202"/>
+  </g>
+
+  <!-- Ilmoitukset -->
+  <g font-size="9.5">
+    <rect x="374" y="282" width="212" height="44" rx="13" fill="#fff" opacity=".88"/>
+    <rect x="382" y="289" width="30" height="30" rx="8" fill="#ff3b6b"/><polygon points="393,297 393,311 404,304" fill="#fff"/>
+    <text x="420" y="300" font-weight="700" fill="#1c1b22">Videot</text><text x="578" y="300" font-size="8" fill="#7a7886" text-anchor="end">nyt</text>
+    <text x="420" y="314" fill="#55535f">Uusi video tililtä @aaro</text>
+
+    <rect x="374" y="332" width="212" height="44" rx="13" fill="#fff" opacity=".88"/>
+    <rect x="382" y="339" width="30" height="30" rx="8" fill="#2fb36b"/><path d="M389 347 h16 v11 h-9 l-4 4 v-4 h-3z" fill="#fff"/>
+    <text x="420" y="350" font-weight="700" fill="#1c1b22">Viestit</text><text x="578" y="350" font-size="8" fill="#7a7886" text-anchor="end">1 min</text>
+    <text x="420" y="364" fill="#55535f">Ella: kato tää!!</text>
+
+    <rect x="374" y="382" width="212" height="44" rx="13" fill="#fff" opacity=".88"/>
+    <rect x="382" y="389" width="30" height="30" rx="8" fill="#ffb627"/><path d="M397 394 l3 6.5 7 1 -5 5 1.2 7 -6.2 -3.3 -6.2 3.3 1.2 -7 -5 -5 7 -1z" fill="#fff"/>
+    <text x="420" y="400" font-weight="700" fill="#1c1b22">Tähtijahti</text><text x="578" y="400" font-size="8" fill="#7a7886" text-anchor="end">3 min</text>
+    <text x="420" y="414" fill="#55535f">Energia täynnä! Pelaa nyt</text>
+
+    <rect x="374" y="432" width="212" height="44" rx="13" fill="#fff" opacity=".88"/>
+    <rect x="382" y="439" width="30" height="30" rx="8" fill="#3b82f6"/><path d="M397 461 c-6 -4 -8 -6 -8 -8.5 a3.5 3.5 0 0 1 8 -1.5 a3.5 3.5 0 0 1 8 1.5 c0 2.5 -2 4.5 -8 8.5z" fill="#fff"/>
+    <text x="420" y="450" font-weight="700" fill="#1c1b22">Kuvat</text><text x="578" y="450" font-size="8" fill="#7a7886" text-anchor="end">5 min</text>
+    <text x="420" y="464" fill="#55535f">jonna ja 23 muuta tykkäsi</text>
+  </g>
+  <rect x="434" y="484" width="92" height="18" rx="9" fill="#fff" opacity=".3"/>
+  <text x="480" y="496.5" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">+ 12 ilmoitusta</text>
+
+  <!-- Taskulamppu ja kamera -->
+  <circle cx="396" cy="526" r="15" fill="#000" opacity=".3"/>
+  <rect x="392" y="518" width="8" height="15" rx="2" fill="#fff"/>
+  <circle cx="564" cy="526" r="15" fill="#000" opacity=".3"/>
+  <rect x="555" y="520" width="18" height="13" rx="3" fill="#fff"/><circle cx="564" cy="526.5" r="3.5" fill="#6c4fd8"/>
+  <rect x="440" y="548" width="80" height="4" rx="2" fill="#fff"/>
+
+  <!-- ===== VIITEVIIVAT ===== -->
+  <g fill="none" stroke="#9a98a6" stroke-width="1.2">
+    <polyline points="312,123 340,123 376,196"/>
+    <polyline points="312,293 340,293 374,304"/>
+    <polyline points="658,333 630,333 610,300"/>
+  </g>
+  <g fill="#6c4fd8" stroke="#ffffff" stroke-width="2">
+    <circle cx="376" cy="196" r="5"/><circle cx="374" cy="304" r="5"/><circle cx="610" cy="300" r="5"/>
+  </g>
+
+  <!-- ===== SELITYKSET ===== -->
+  <g font-size="13.5" fill="#55535f">
+    <g text-anchor="end">
+      <text x="300" y="116" font-size="18" font-weight="700" fill="#1c1b22">Värit ja liike</text>
+      <text x="300" y="138">Kirkkaat värit ja liikkuvat kuvat</text>
+      <text x="300" y="156">vetävät katseen puoleensa.</text>
+
+      <text x="300" y="286" font-size="18" font-weight="700" fill="#1c1b22">Ilmoitukset</text>
+      <text x="300" y="308">Viestit kertyvät lukitusnäytölle</text>
+      <text x="300" y="326">ja kutsuvat avaamaan sovelluksen.</text>
+
+      <text x="300" y="456" font-size="18" font-weight="700" fill="#1c1b22">Värinä</text>
+      <text x="300" y="478">Puhelin värisee taskussa, ja</text>
+      <text x="300" y="496">huomio kääntyy siihen heti.</text>
+    </g>
+
+    <text x="670" y="96" font-size="18" font-weight="700" fill="#1c1b22">Äänet</text>
+    <text x="670" y="118">Hälytys- ja merkkiäänet saavat</text>
+    <text x="670" y="136">katsomaan kesken muun tekemisen.</text>
+
+    <text x="670" y="326" font-size="18" font-weight="700" fill="#1c1b22">Näyttö syttyy itsestään</text>
+    <text x="670" y="348">Näyttö herää, kun puhelin</text>
+    <text x="670" y="366">nostetaan tai käsi käy lähellä.</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Lisää luettavaa",
+    "body": "Näistä linkeistä löydät lisää tietoa turvallisesta netin ja puhelimen käytöstä. Linkit avautuvat uuteen välilehteen.\n\nMannerheimin Lastensuojeluliitto (MLL) kertoo sivuillaan, miten lapset ja media sopivat yhteen ja mistä kotona kannattaa keskustella. Pelastakaa Lapset on järjestö, joka tekee työtä lasten turvallisuuden puolesta myös netissä. Sen sivuilta löytyy ohjeita siihen, mitä tehdä, jos netissä tapahtuu jotakin ikävää.\n\nLue sivuja mieluiten yhdessä aikuisen kanssa. Niistä voi myös poimia ideoita perheen omaan puhelinsopimukseen, josta on esimerkki viimeisessä osiossa.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "link",
+      "url": "https://www.mll.fi/vanhemmille/tietoa-lapsiperheen-elamasta/lapset-ja-media/",
+      "label": "MLL: Lapset ja media"
+    },
+    {
+      "type": "link",
+      "url": "https://www.pelastakaalapset.fi/",
+      "label": "Pelastakaa Lapset"
+    }
+  ]
+}

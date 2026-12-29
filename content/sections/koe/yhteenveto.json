@@ -1,0 +1,17 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "logo": true,
+  "text": {
+    "heading": "Hienoa työtä! 🎉",
+    "body": "Tässä ovat kaikki vastauksesi. Kysymyksiin ei ole yhtä oikeaa vastausta, vaan niistä keskustellaan vanhemman kanssa. Tulosta vastaukset tai tallenna ne PDF:nä ja käykää ne läpi yhdessä aikuisen kanssa.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "summary"
+    }
+  ]
+}

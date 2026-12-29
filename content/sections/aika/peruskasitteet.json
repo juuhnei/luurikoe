@@ -1,0 +1,14 @@
+{
+  "layout": "title-image",
+  "advance": "button",
+  "text": {
+    "heading": "Peruskäsitteet",
+    "size": "m",
+    "bold": false,
+    "align": "center"
+  },
+  "image": {
+    "src": "/images/luuri-termit.svg",
+    "alt": ""
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-04",
+      "prompt": "Miksi peleissä käytetään omaa valuuttaa, kuten kolikoita tai timantteja?",
+      "options": [
+        "Jotta et huomaisi, kuinka paljon oikeaa rahaa kulutat",
+        "Koska oikealla rahalla ei voi maksaa netissä",
+        "Jotta peli olisi reilumpi kaikille"
+      ]
+    }
+  ]
+}

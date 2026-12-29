@@ -1,0 +1,12 @@
+{
+  "title": "Mitä voin tehdä",
+  "kind": "study",
+  "description": "Ota ohjaimet omiin käsiin",
+  "icon": "💪",
+  "screens": [
+    "mita-voin-tehda-intro",
+    "tyokalu-vai-ajantappaja",
+    "mita-tehda-tilalle",
+    "lisatietoa"
+  ]
+}

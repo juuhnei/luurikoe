@@ -1,0 +1,23 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Kysymys 2",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "hyvat-tavat2",
+      "prompt": "Saat kännykkääsi viestin tuntemattomalta: \"Moi, vaikutat kivalta :) Olen myös 13-vuotias tyttö. Ollaanko kavereita ja voidaanko nähdä?\" Mitä teet?",
+      "options": [
+        "Kysyn hänestä lisää tietoa",
+        "En vastaa mitään, hän on melko varmasti huijari",
+        "Vastaan, että voidaan tavata, mutta jossain julkisella paikalla"
+      ],
+      "multi": false
+    }
+  ]
+}

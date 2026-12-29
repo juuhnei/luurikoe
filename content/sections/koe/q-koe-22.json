@@ -1,0 +1,15 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-22",
+      "prompt": "Jos poistat julkaisemasi kuvan, katoaako se lopullisesti?",
+      "options": [
+        "Kyllä, aina",
+        "Ei välttämättä: joku on voinut tallentaa sen tai ottaa siitä kuvakaappauksen"
+      ]
+    }
+  ]
+}

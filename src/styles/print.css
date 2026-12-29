@@ -1,0 +1,54 @@
+/* Printing happens from the summary screen: everything marked .no-print
+   (header, navigation, action buttons) is hidden, so the output is the
+   screen heading plus the answer summary in plain black on white. */
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 12pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .app {
+    max-width: none;
+    padding: 0;
+  }
+
+  .screen {
+    animation: none;
+  }
+
+  .screen-card {
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  .summary-answer {
+    color: #000;
+  }
+
+  .summary-options {
+    color: #444;
+  }
+
+  .summary-options li.picked {
+    color: #000;
+  }
+
+  .write-line,
+  .signature-line {
+    border-color: #000;
+  }
+
+  .signature-name {
+    color: #000;
+  }
+
+  .summary-item {
+    break-inside: avoid;
+  }
+}

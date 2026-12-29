@@ -1,0 +1,18 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-09",
+      "prompt": "Mitkä näistä asetuksista vähentävät puhelimen houkuttelevuutta? Valitse kaikki oikeat.",
+      "options": [
+        "Ilmoitusten laittaminen pois",
+        "Harmaasävytila",
+        "Näytön kirkkaus täysille",
+        "Sovelluksille päivittäinen aikaraja"
+      ],
+      "multi": true
+    }
+  ]
+}

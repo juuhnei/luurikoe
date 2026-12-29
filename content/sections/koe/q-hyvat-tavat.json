@@ -1,0 +1,18 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "hyvat-tavat",
+      "prompt": "Mitkä näistä ovat fiksuja puhelintapoja? Valitse kaikki oikeat.",
+      "options": [
+        "Laitan puhelimen pois yöksi",
+        "Kiusaan muita nimettömänä",
+        "Kysyn luvan ennen kuin kuvaan kaveria",
+        "Selaan puhelinta ruokapöydässä"
+      ],
+      "multi": true
+    }
+  ]
+}

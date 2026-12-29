@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="vid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2a3d"/><stop offset="1" stop-color="#6d5bd0"/>
+    </linearGradient>
+    <linearGradient id="prod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb36b"/><stop offset="1" stop-color="#e2557a"/>
+    </linearGradient>
+    <linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b7cf0"/><stop offset="1" stop-color="#5a46c8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" rx="20" fill="#f7f7f9"/>
+
+  <!-- Otsikko -->
+  <text x="670" y="76" font-size="22" font-weight="700" fill="#1c1b22">Peruskäsitteet</text>
+  <text x="670" y="100" font-size="14" fill="#6b6977">Mitä puhelimen ruudulla on?</text>
+
+  <!-- ===== PUHELIN ===== -->
+  <rect x="350" y="30" width="260" height="540" rx="44" fill="#1c1b22"/>
+  <rect x="362" y="42" width="236" height="516" rx="34" fill="#ffffff"/>
+  <rect x="452" y="50" width="56" height="16" rx="8" fill="#1c1b22"/>
+
+  <!-- Tilarivi -->
+  <text x="382" y="64" font-size="11" font-weight="600" fill="#1c1b22">21:53</text>
+  <rect x="558" y="56" width="20" height="10" rx="2.5" fill="none" stroke="#1c1b22" stroke-width="1.2"/>
+  <rect x="560" y="58" width="13" height="6" rx="1" fill="#1c1b22"/>
+
+  <!-- Notifikaatio -->
+  <rect x="372" y="78" width="216" height="58" rx="14" fill="#ecebf1"/>
+  <rect x="382" y="91" width="30" height="30" rx="8" fill="url(#icon)"/>
+  <polygon points="393,99 393,113 404,106" fill="#fff"/>
+  <text x="420" y="98" font-size="9" fill="#7a7886" letter-spacing=".4">VIDEOT · NYT</text>
+  <text x="420" y="113" font-size="11" font-weight="600" fill="#1c1b22">5 uutta videota sinulle</text>
+  <text x="420" y="127" font-size="10" fill="#55535f">Katso ennen kuin ne katoavat</text>
+
+  <!-- Sovelluksen yläpalkki -->
+  <text x="376" y="162" font-size="15" font-weight="700" fill="#1c1b22">Videot</text>
+  <circle cx="574" cy="157" r="6" fill="none" stroke="#1c1b22" stroke-width="1.5"/>
+  <line x1="578.5" y1="161.5" x2="583" y2="166" stroke="#1c1b22" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Video -->
+  <rect x="372" y="172" width="216" height="150" rx="12" fill="url(#vid)"/>
+  <circle cx="480" cy="247" r="20" fill="#ffffff" opacity=".9"/>
+  <polygon points="474,237 474,257 490,247" fill="#2b2a3d"/>
+  <rect x="380" y="306" width="200" height="3" rx="1.5" fill="#ffffff" opacity=".3"/>
+  <rect x="380" y="306" width="74" height="3" rx="1.5" fill="#ffffff"/>
+  <circle cx="384" cy="338" r="9" fill="#d8d5e6"/>
+  <text x="399" y="342" font-size="11" font-weight="600" fill="#1c1b22">@ville_pelaa</text>
+  <path d="M553 343 c-6 -4 -8 -6 -8 -8.5 a3.2 3.2 0 0 1 8 -1 a3.2 3.2 0 0 1 8 1 c0 2.5 -2 4.5 -8 8.5z" fill="#e2557a"/>
+  <text x="586" y="342" font-size="10" fill="#55535f" text-anchor="end">12 t</text>
+
+  <!-- Mainos -->
+  <rect x="372" y="356" width="216" height="120" rx="12" fill="#f3f3f6" stroke="#e2e1e8"/>
+  <text x="382" y="373" font-size="9" fill="#7a7886" letter-spacing=".4">SPONSOROITU</text>
+  <rect x="382" y="382" width="70" height="82" rx="8" fill="url(#prod)"/>
+  <rect x="398" y="414" width="38" height="20" rx="10" fill="#ffffff" opacity=".85"/>
+  <circle cx="408" cy="424" r="3" fill="#e2557a"/><circle cx="426" cy="424" r="3" fill="#e2557a"/>
+  <text x="462" y="396" font-size="12" font-weight="700" fill="#1c1b22">Pelinappi Pro</text>
+  <text x="462" y="412" font-size="10" fill="#9a98a6" text-decoration="line-through">29,90 €</text>
+  <text x="502" y="412" font-size="11" font-weight="700" fill="#d63b5f">14,90 €</text>
+  <text x="462" y="425" font-size="9" fill="#55535f">Tarjous päättyy tänään</text>
+  <rect x="462" y="434" width="114" height="30" rx="8" fill="#1c1b22"/>
+  <text x="519" y="453" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Osta nyt</text>
+
+  <!-- Alapalkki -->
+  <line x1="362" y1="490" x2="598" y2="490" stroke="#ecebf1"/>
+  <g fill="none" stroke="#1c1b22" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M386 524 v-9 l8 -6 8 6 v9z"/>
+    <circle cx="436" cy="516" r="6"/><line x1="440.5" y1="520.5" x2="444" y2="524"/>
+    <rect x="470" y="508" width="20" height="16" rx="5"/><line x1="480" y1="512" x2="480" y2="520"/><line x1="476" y1="516" x2="484" y2="516"/>
+    <path d="M516 509 h16 v12 h-9 l-5 4 v-4 h-2z"/>
+    <circle cx="568" cy="513" r="4"/><path d="M560 525 a8 6 0 0 1 16 0"/>
+  </g>
+  <rect x="440" y="544" width="80" height="4" rx="2" fill="#1c1b22"/>
+
+  <!-- ===== VIITEVIIVAT ===== -->
+  <g fill="none" stroke="#9a98a6" stroke-width="1.2">
+    <polyline points="312,103 340,103 372,107"/>
+    <polyline points="312,247 372,247"/>
+    <polyline points="312,467 350,467"/>
+    <polyline points="658,363 620,363 588,380"/>
+    <polyline points="658,487 630,487 576,452"/>
+  </g>
+  <g fill="#6c4fd8" stroke="#ffffff" stroke-width="2">
+    <circle cx="372" cy="107" r="5"/><circle cx="372" cy="247" r="5"/><circle cx="350" cy="467" r="5"/>
+    <circle cx="588" cy="380" r="5"/><circle cx="576" cy="452" r="5"/>
+  </g>
+
+  <!-- ===== SELITYKSET ===== -->
+  <g font-size="13.5" fill="#55535f">
+    <g text-anchor="end">
+      <text x="300" y="96" font-size="18" font-weight="700" fill="#1c1b22">Notifikaatio</text>
+      <text x="300" y="118">Viesti, joka ilmestyy ruudulle ja</text>
+      <text x="300" y="136">houkuttelee avaamaan sovelluksen.</text>
+
+      <text x="300" y="240" font-size="18" font-weight="700" fill="#1c1b22">Sovellus</text>
+      <text x="300" y="262">Ohjelma puhelimessa: peli, some</text>
+      <text x="300" y="280">tai videopalvelu. Arkikielessä ”äppi”.</text>
+
+      <text x="300" y="460" font-size="18" font-weight="700" fill="#1c1b22">Puhelin</text>
+      <text x="300" y="482">Taskukokoinen tietokone, jonka</text>
+      <text x="300" y="500">sisällä kaikki sovellukset ovat.</text>
+    </g>
+
+    <text x="670" y="356" font-size="18" font-weight="700" fill="#1c1b22">Mainos</text>
+    <text x="670" y="378">Maksettu sisältö, jonka tarkoitus</text>
+    <text x="670" y="396">on saada sinut haluamaan jotain.</text>
+
+    <text x="670" y="480" font-size="18" font-weight="700" fill="#1c1b22">Osta-nappi</text>
+    <text x="670" y="502">Yksi painallus, ja oikeaa rahaa</text>
+    <text x="670" y="520">lähtee tililtä.</text>
+  </g>
+</svg>

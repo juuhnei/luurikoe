@@ -1,0 +1,9 @@
+{
+  "title": "Sopimus",
+  "kind": "contract",
+  "description": "Esimerkki perheen puhelinsopimuksesta",
+  "icon": "🤝",
+  "screens": [
+    "sopimus-esimerkki"
+  ]
+}

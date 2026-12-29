@@ -1,0 +1,176 @@
+LUURIKOE – QUICK GUIDES
+=======================
+
+Everything below is run from the project folder in a terminal.
+First time only:  npm install          (needs Node.js 18 or newer)
+
+
+1. RUN THE PRESENTATION LOCALLY
+--------------------------------
+    npm run dev
+Open http://localhost:5173 in a browser. Edits to code or content
+show up immediately without a restart. Stop with Ctrl+C.
+
+
+2. EDIT SLIDES WITH THE EDITOR
+------------------------------
+    npm run editor
+This starts the dev server and opens http://localhost:5173/editor.html
+(also reachable via the "Muokkaa ✏️" link in the top-right of the
+presentation while the dev server is running).
+
+    Left panel    the content tree: Etusivu (main page), then each
+                  section with its slides. "+ Uusi dia" under a section
+                  adds a slide there; "+ Uusi osio" adds a section.
+    Middle        live preview (main page or the selected slide); toggle
+                  Tietokone / Puhelin width; the preview's own buttons work
+    Right panel   depends on what is selected:
+                  - Etusivu: presentation title, intro text
+                  - a section: type (Opiskelu / Koe / Sopimus — decides
+                    the group on the main page), icon (emoji), name,
+                    description, folder name; ▲ ▼ reorder, Poista osio
+                  - a slide: Monista / ▲ ▼ / Poista, "Siirrä toiseen
+                    osioon", layout (4 options), heading, text, size,
+                    bold, alignment, image, logo, how the slide advances,
+                    slide id, and "Lisäosat" (questions/links as JSON)
+
+    Save:  Tallenna button or Ctrl+S / Cmd+S
+
+Saving writes files into content/ (see 4). Saving is disabled while
+there are errors; the right panel lists them. Unsaved edits survive a
+page reload. "Lataa levyltä" throws the draft away and re-reads the files.
+
+Text tips: each line in the text box is a paragraph; start a line with
+"- " to make a bullet list. Text in quotes ("…", “…” or ”…”) is shown
+in lilac together with the quote marks; ==text== makes any other words
+lilac (the == marks are hidden). **text** makes words bold. Works in
+headings too.
+
+
+3. ADD PICTURES
+---------------
+Either click "Lataa uusi kuva…" in the editor (saves into public/images/
+with a safe lower-case file name), or copy a file into public/images/
+yourself and pick it from the dropdown. Reference by hand as
+"/images/<file>". Supported: png, jpg, gif, webp, svg, avif.
+
+
+4. WHERE THE CONTENT LIVES (editing by hand)
+--------------------------------------------
+    content/deck.json                       title, intro text, section order
+    content/sections/<section>/_section.json  section title, kind
+                                              (study/exam/contract), icon,
+                                              description, slide order
+    content/sections/<section>/<slide>.json   one slide per file;
+                                              file name = slide id
+    public/images/                          pictures
+
+How the app flows: main page → pick a section → its slides → "Valmis ✓"
+on the last slide → back on the main page, the section shows "Tehty ✓".
+The main page lists "kind": "study" sections numbered under Opiskelu,
+then a line and the "exam" section, then a line and the "contract" one.
+Progress and answers live in the browser (localStorage) only.
+
+A slide file:
+    {
+      "layout":  "text" | "title-image" | "image-left" | "image-top",
+      "advance": "button" | "tap-anywhere" | "auto-after-answer",
+      "logo":    true,
+      "text":    { "heading": "...", "body": "...",
+                   "size": "s"|"m"|"l", "bold": false,
+                   "align": "left"|"center" },
+      "image":   { "src": "/images/kuva.png", "alt": "..." },
+      "extras":  [ ...questions, links, reveal, summary... ]
+    }
+
+A summary lists the answers for printing (nothing is graded):
+    { "type": "summary", "section": "koe" }
+"section" limits it to one section's questions (leave it out for all).
+Add "signatures": ["Lapsi", "Aikuinen"] to make it a form to sign:
+signature lines are added and empty answers get a line to write on by
+hand. The Sopimus section uses this for the family contract template.
+
+To add a slide by hand: create content/sections/<section>/<id>.json and
+add the id to the "screens" list in that section's _section.json. To add
+a section: create the folder with a _section.json and add the folder
+name to "sections" in content/deck.json. Field reference:
+src/content/types.ts. Rules that are checked: src/content/validate.ts.
+
+
+5. CHECK EVERYTHING (run before committing)
+-------------------------------------------
+    npm test
+Checks the content rules (unique ids, images exist, https links,
+every section and slide file listed in its index), the answer logic,
+the editor and the save plugin. Advisory things such as "the summary is not the
+last slide of its section" are printed as warnings but do not fail the tests;
+the editor shows the same warnings in the right-hand panel.
+
+    npm run build
+Type-checks and builds the production site into dist/.
+    npm run preview        serves dist/ locally to check it.
+
+
+6. SAVE YOUR WORK TO GIT / GITHUB
+---------------------------------
+First time:
+    git init
+    git add .
+    git commit -m "Initial commit"
+    (create an empty repo on GitHub, then:)
+    git remote add origin git@github.com:<user>/luurikoe.git
+    git push -u origin main
+
+After editing with the editor:
+    git status             see which content/ files changed
+    git diff               review the changes
+    git add content public/images
+    git commit -m "Update slides"
+    git push
+
+node_modules/ and dist/ are ignored on purpose (see .gitignore).
+
+
+7. PUBLISH (DigitalOcean App Platform, free static site)
+--------------------------------------------------------
+Create → App → pick the GitHub repo → resource type "Static Site".
+Build command: npm run build     Output directory: dist
+Every push to the main branch redeploys. Details and the nginx
+alternative are in README.md.
+
+Note: the editor and its save API exist only on the dev server. The
+published site never includes them – all content changes go through
+the editor locally, then git.
+
+
+8. TROUBLESHOOTING
+------------------
+"Tallennus toimii vain kehityspalvelimella"
+    You opened the editor from a built/preview/deployed site. Run
+    npm run editor and use the localhost:5173 address.
+
+Port 5173 already in use
+    Another dev server is running. Stop it (Ctrl+C in that terminal)
+    or run: npx vite --port 5174
+
+Slide shows "Kuva puuttuu"
+    The layout needs an image; pick or upload one, or switch the
+    layout to "Vain teksti".
+
+npm test fails after editing JSON by hand
+    Read the message: usually a duplicate id, an image path that does
+    not exist under public/, a file in content/screens/ missing from
+    deck.json, or a JSON syntax error (trailing comma, missing quote).
+
+Editor shows old content after editing files by hand
+    Click "Lataa levyltä" (discards unsaved editor changes).
+
+Start the presentation from the beginning in the browser
+    Use "Aloita alusta" on the summary slide (clears answers and the
+    "Tehty ✓" marks), or clear the site's localStorage. Progress and
+    answers are stored only in the browser.
+
+npm install fails or hangs
+    Check the Node version (node --version, needs 18+) and try
+    npm install again. As a last resort delete the node_modules/
+    folder and run npm install once more. Keep package-lock.json.

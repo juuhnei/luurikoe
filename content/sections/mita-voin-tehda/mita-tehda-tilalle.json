@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Mitä tehdä puhelimen tilalle?",
+    "body": "Puhelimen käyttöä on vaikea vähentää, jos tilalle ei tule mitään. Helpointa se on silloin, kun on tekemistä, jota oikeasti odottaa.\n\n**Harrastus** on paras vastalääke selaamiselle. Siinä oppii uutta, saa kavereita ja huomaa itse kehittyvänsä. Harrastuksen ei tarvitse olla kallis eikä siinä tarvitse olla hyvä. Kokeile rohkeasti eri asioita, kunnes löydät omasi.\n\nIdeoita, joista voi aloittaa:\n- Liiku: pallopelit, uinti, pyöräily, tanssi, skeittaus tai kiipeily\n- Tee käsilläsi: piirrä, askartele, rakenna, leivo tai nikkaroi\n- Soita, laula tai tee omaa musiikkia\n- Lue kirjoja tai sarjakuvia tai pelaa lautapelejä\n- Kysy kaveria ulos tai kylään\n\nMieti, mitä näistä haluaisit kokeilla, ja kerro siitä aikuiselle. Hän voi auttaa sinua pääsemään alkuun.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

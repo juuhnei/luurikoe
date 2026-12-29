@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-05",
+      "prompt": "Mitä pelien yllätyslaatikot ja arkut muistuttavat eniten?",
+      "options": [
+        "Rahapeliautomaattia",
+        "Joululahjaa",
+        "Koulun arvosanaa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-06",
+      "prompt": "Mikä on tutkijoiden mukaan kaikkein tehokkain tapa saada ihminen käyttämään puhelinta paljon?",
+      "options": [
+        "Satunnaiset palkinnot",
+        "Tylsä sisältö",
+        "Pitkät latausajat"
+      ]
+    }
+  ]
+}

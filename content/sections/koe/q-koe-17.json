@@ -1,0 +1,17 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-17",
+      "prompt": "Mistä vuodesta alkaen älypuhelimet ja some yleistyivät lasten ja nuorten keskuudessa?",
+      "options": [
+        "Noin vuodesta 1990",
+        "Noin vuodesta 2000",
+        "Noin vuodesta 2010",
+        "Noin vuodesta 2020"
+      ]
+    }
+  ]
+}

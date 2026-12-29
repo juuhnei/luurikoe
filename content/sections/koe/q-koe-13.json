@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-13",
+      "prompt": "Mitä tarkoittaa somekupla?",
+      "options": [
+        "Sovellus näyttää yhä enemmän samanlaista sisältöä, ja alat luulla, että kaikki ajattelevat samoin",
+        "Puhelimen näyttöön tullut kupla tai naarmu",
+        "Somevaikuttajien yhteinen juhla"
+      ]
+    }
+  ]
+}

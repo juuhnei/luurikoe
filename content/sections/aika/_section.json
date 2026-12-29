@@ -1,0 +1,19 @@
+{
+  "title": "Aika",
+  "kind": "study",
+  "description": "Miten puhelin vie aikaasi",
+  "icon": "⏰",
+  "screens": [
+    "aika-intro",
+    "peruskasitteet",
+    "ruutuaika",
+    "uusi-dia",
+    "uusi-dia-2",
+    "uusi-dia-3",
+    "uusi-dia-4",
+    "uusi-dia-7",
+    "uusi-dia-8",
+    "mita-ruutuaika-vie",
+    "uusi-dia-10"
+  ]
+}

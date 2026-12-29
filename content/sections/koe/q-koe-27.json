@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-27",
+      "prompt": "Saat viestin: ”Voitit uuden puhelimen! Klikkaa linkkiä ja anna pankkitunnuksesi.” Mikä tämä todennäköisesti on?",
+      "options": [
+        "Huijaus eli tietojenkalastelu",
+        "Oikea arvonta",
+        "Tavallinen viesti puhelinoperaattorilta"
+      ]
+    }
+  ]
+}

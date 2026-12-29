@@ -1,0 +1,12 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "text-question",
+      "id": "koe-11",
+      "prompt": "Mitä aivoissa tapahtuu unen aikana? Kerro omin sanoin.",
+      "placeholder": "Kirjoita vastauksesi tähän…"
+    }
+  ]
+}

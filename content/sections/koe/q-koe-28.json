@@ -1,0 +1,17 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-28",
+      "prompt": "Mikä näistä on puhelimen käyttöä työkaluna?",
+      "options": [
+        "Selaan videoita, koska on tylsää",
+        "Katson kartasta reitin kaverin luo",
+        "Avaan pelin, koska se lähetti ilmoituksen",
+        "Katson, onko someen tullut jotain uutta"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-19",
+      "prompt": "Huonona päivänä somen syöte alkaa tarjota sinulle ihonhoitotuotteita ja neuvoja helppoon rahaan. Mitä teet?",
+      "options": [
+        "Ostan tuotteen, jotta olo paranisi",
+        "Laitan puhelimen pois ja teen jotain muuta tai puhun aikuiselle",
+        "Selaan lisää, kunnes löydän paremman neuvon"
+      ]
+    }
+  ]
+}

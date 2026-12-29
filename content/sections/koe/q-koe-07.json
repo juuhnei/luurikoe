@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-07",
+      "prompt": "Netflixin perustaja Reed Hastings on sanonut, että heidän suurin kilpailijansa on…",
+      "options": [
+        "televisio",
+        "käyttäjien uni",
+        "kirjasto"
+      ]
+    }
+  ]
+}

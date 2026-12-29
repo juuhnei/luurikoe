@@ -1,0 +1,18 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-26",
+      "prompt": "Mikä tekee salasanasta hyvän? Valitse kaikki oikeat.",
+      "options": [
+        "Se on pitkä ja vaikea arvata",
+        "Eri palveluissa on eri salasana",
+        "Siinä on oma nimi ja syntymävuosi",
+        "Se kerrotaan parhaalle kaverille"
+      ],
+      "multi": true
+    }
+  ]
+}

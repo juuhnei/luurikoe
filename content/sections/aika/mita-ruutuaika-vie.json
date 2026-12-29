@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Mitä ruutuaika vie sinulta?",
+    "body": "Tarkkaile ensi kerralla tätä: kaveri haluaa näyttää sinulle puhelimesta yhden asian. Usein siihen ei jäädä, vaan jäätte selaamaan yhdessä pitkäksi aikaa. Kumpikaan ei päättänyt niin. Sovellus teki juuri sen, mihin se on suunniteltu.\n\nRuudulla kulunut aika on aina pois jostakin muusta:\n- **Muistot ja taidot.** Selaamisesta ei jää muistoja, eikä siinä opi taitoja. Moni paljon ruutuja käyttänyt kertoo jälkeenpäin, että tuntuu kuin lapsuus tai nuoruus olisi mennyt ohi.\n- **Oma tekeminen.** Ilman puhelinta lapset luovat itse: askartelevat, tanssivat, tekevät elokuvia ja musiikkia. Puhelimella seurataan, kun muut tekevät näitä.\n- **Kaverit.** Kaverin kysyminen ulos voi välillä tuntua työläältä. Jälkeenpäin se on silti paljon mukavampaa kuin se, että olisi selannut puhelinta koko päivän.\n- **Keho.** Keho pysyy terveenä, kun se liikkuu. Ruudun ääressä ollaan paikoillaan, jolloin kunto huononee ja ryhti heikkenee.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

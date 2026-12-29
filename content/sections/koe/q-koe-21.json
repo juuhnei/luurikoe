@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-21",
+      "prompt": "Kaverisi esiintyy hauskassa videossa. Mitä teet ennen kuin julkaiset sen?",
+      "options": [
+        "Julkaisen heti, koska video on hauska",
+        "Paras etten julkaise kuvaa ollenkaan",
+        "Julkaisen ja poistan myöhemmin"
+      ]
+    }
+  ]
+}

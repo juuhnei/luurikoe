@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Kun sosiaalisen median sisältö yrittää korjata alakulon",
+    "body": "Kun olo on huono, sovellus huomaa sen usein ennen kuin itse ehdit. Se näkee, mihin pysähdyt: surullisiin videoihin, ulkonäköön liittyviin julkaisuihin ja kuviin muiden paremmasta elämästä. Sitten se näyttää sinulle lisää samaa, koska huono mieli pitää sinut ruudulla. Sovelluksen tehtävä ei ole parantaa oloasi vaan pitää sinut selaamassa.\n\nSeuraavaksi syöte tarjoaa sinulle tapoja muuttua: miten saat täydellisen ihon, mitä sinun pitää ostaa, miten tienaat helposti rahaa tai miten sinusta tulee suosittu. Neuvot kuulostavat avulta, mutta ne ovat lähinnä huijauksia, kalliita tuotteita, vaarallisia haasteita tai pelejä, joihin uppoaa rahaa. Kaikkien niiden takana on sama ajatus: kelpaat vasta, kun olet muuttunut joksikin muuksi. Niiden tekijät tienaavat sinun huonolla olollasi, ja mitä huonompi olo, sitä paremmin korjaukset myyvät.\n\nOikea apu huonoon oloon ei löydy sovelluksen syötteestä. Se on uni, liikunta, kaverit kasvokkain ja puhuminen aikuiselle. Jos huomaat, että syöte alkaa tarjota sinulle korjauksia, laita puhelin pois. Sovellus on silloin huomannut, että voit huonosti, ja yrittää hyötyä siitä.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

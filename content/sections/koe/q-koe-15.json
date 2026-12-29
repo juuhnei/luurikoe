@@ -1,0 +1,18 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-15",
+      "prompt": "Mitä kannattaa kysyä itseltään, kun näkee netissä vakuuttavan väitteen? Valitse kaikki oikeat.",
+      "options": [
+        "Kuka tämän on tehnyt, ja mitä hän hyötyy?",
+        "Onko tämä mainos tai kaupallinen yhteistyö?",
+        "Löytyykö sama tieto muualta?",
+        "Kuinka monta tykkäystä tällä on?"
+      ],
+      "multi": true
+    }
+  ]
+}

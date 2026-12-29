@@ -1,0 +1,14 @@
+{
+  "title": "Aivot",
+  "kind": "study",
+  "description": "Keskittyminen ja oppiminen",
+  "icon": "🧠",
+  "screens": [
+    "aivot-intro",
+    "uusi-dia-9",
+    "uusi-dia-11",
+    "uusi-dia-12",
+    "uusi-dia-15",
+    "uusi-dia-13"
+  ]
+}

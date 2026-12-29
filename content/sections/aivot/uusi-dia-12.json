@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Unen merkitys aivoille",
+    "body": "Unen merkitys ihmisen hyvinvoinnille on valtava, ja se on erityisen tärkeää aivoille. Unen aikana aivot käsittelevät päivän tapahtumat ja siirtävät opitut asiat muistiin. Kouluikäinen tarvitsee unta noin 9–11 tuntia yössä.\n\nPuhelimen selailu iltaisin kuitenkin myöhästyttää nukkumaan menemistä ja hankaloittaa herkästi nukahtamista. Näytön kirkas valo ja jännittävä sisältö pitävät aivot virkeinä juuri silloin, kun niiden pitäisi rauhoittua. Jos ihminen nukkuu jatkuvasti liian vähän, uuden oppiminen vaikeutuu, olo on kärttyinen ja tekee esimerkiksi mieli koko ajan herkutella koska keho hakee sitä kautta energiaa.\n\nHyvä nyrkkisääntö on, että ruutua ei katsota lähellä nukkumaanmenoa eikä puhelinta selata sängyssä illalla tai aamulla. Yksinkertainen tapa onnistua tässä on jättää puhelin yöksi makuuhuoneen ulkopuolelle.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

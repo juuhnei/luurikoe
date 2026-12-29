@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-33",
+      "prompt": "Pyöräilet kaverin luo, ja puhelin piippaa taskussa. Mitä teet?",
+      "options": [
+        "Vilkaisen viestin nopeasti ajaessani",
+        "Katson viestin vasta perillä tai pysähdyn ensin turvalliseen paikkaan",
+        "Ajan yhdellä kädellä ja vastaan samalla"
+      ]
+    }
+  ]
+}

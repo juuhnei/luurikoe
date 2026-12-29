@@ -1,0 +1,15 @@
+{
+  "layout": "image-left",
+  "advance": "button",
+  "text": {
+    "heading": "Mainoksia kaikkialla",
+    "body": "Sosiaalinen media on sisällöntuottajille työtä. He saavat palkkansa mainostajilta, jotka haluavat omat tuotteensa näkyville. Siksi toivotaan, että tykkäät sisällöstä ja seuraat sitä: mitä enemmän katsojia ja huomiota sisällöntuottaja saa, sitä enemmän mainostajat hänelle maksavat.\n\nKun tubettaja suosittelee videolla jotakin tuotetta, hän ei välttämättä itse edes pidä siitä. Mieti, miksi hän silti suosittelee sitä katsojille. Suomessa maksetut suositukset pitää merkitä esimerkiksi sanoilla \"mainos\" tai \"kaupallinen yhteistyö\", mutta merkintä on usein pieni ja helppo ohittaa. Opettele etsimään se.\n\nRahaa pyydetään myös peleissä. Pelin oma valuutta, pienet ostokset ja palkintolaatikot ovat kaikki tapoja saada sinut käyttämään oikeaa rahaa. Hyvä nyrkkisääntö on, että kun jokin on ilmaista, maksat siitä ajallasi ja huomiollasi. Ne ovat mainostajille rahan arvoisia.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "image": {
+    "src": "/images/mainos-tubevideo.svg",
+    "alt": ""
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Alakulo",
+  "kind": "study",
+  "description": "Miksi some ei ole todellisuutta",
+  "icon": "🌧️",
+  "screens": [
+    "alakulo-intro",
+    "uusi-dia-17",
+    "alakulo-onnellisuus",
+    "uusi-dia-14",
+    "paha-mieli-jalkeenpain",
+    "uusi-dia-18",
+    "uusi-dia-16",
+    "uusi-dia-5",
+    "netin-vaarat-esimerkit"
+  ]
+}

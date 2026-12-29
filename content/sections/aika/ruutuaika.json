@@ -1,0 +1,23 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Kuka hyötyy, kun käytät paljon puhelinta?",
+    "body": "Mitä enemmän käytät puhelinta, sitä enemmän näet ==mainoksia== ja sitä todennäköisemmin teet puhelimella ==ostoksia==. Mainostajat ja sovellusten tekijät saavat tästä rahaa. Myös puhelinten ja käyttöjärjestelmien valmistajat, kuten Apple ja Google, saavat usein osan näistä rahoista. Siksi itse puhelinkin on suunniteltu mahdollisimman koukuttavaksi.\n\nTutkimusten mukaan ihmiset ottavat puhelimen käteen keskimäärin noin sata kertaa päivässä. Usein se tapahtuu huomaamatta: käsi hakee puhelinta aina, kun on hetki tyhjää aikaa, vaikka mitään tärkeää ei ole tapahtunut.\n\nSinun aikasi ja huomiosi ovat siis sovellusten tekijöille ja puhelinten valmistajille rahaa. Mitä pidempään pysyt ruudulla, sitä enemmän he ansaitsevat. Seuraavilla dioilla katsotaan, millä keinoilla puhelin ja sovellukset pitävät sinut ruudun ääressä.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "reveal",
+      "buttonLabel": "Näytä vinkki 💡",
+      "content": [
+        {
+          "type": "text",
+          "body": "Sopikaa kotona yhdessä, kuinka paljon ruutuaikaa päivässä on sopivasti, ja pidä joka päivä myös täysin luurittomia hetkiä."
+        }
+      ]
+    }
+  ]
+}

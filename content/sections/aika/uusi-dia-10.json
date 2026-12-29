@@ -1,0 +1,18 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Video",
+    "body": "Katso video siitä, kuinka paljon aikaa käytämme puhelimeen. Linkki avautuu uuteen välilehteen. Laita videon asetuksista oikeasta alakulmasta suomenkielinen tekstitys päälle.\n⚙️ Asetukset -> Tekstitykset -> Auto-Translate -> Suomi\n\nKirjoita videon jälkeen ajatuksesi paperille. Mikä videossa yllätti sinut? \n\nKuinka paljon aikaa haluaisit itse käyttää puhelimella päivässä? \n\nMieti myös, mitä haluaisit tehdä ajallasi mielummin kuin olla puhelimelle. Kirjoita vastauksesi paperille.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "link",
+      "url": "https://www.youtube.com/watch?v=4TMPXK9tw5U",
+      "label": "Katso video YouTubessa"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# DigitalOcean App Platform spec. Create the app with:
+#   doctl apps create --spec .do/app.yaml
+name: luurikoe
+region: fra
+static_sites:
+  - name: web
+    github:
+      repo: juuhnei/luurikoe
+      branch: master
+      deploy_on_push: true
+    environment_slug: node-js
+    build_command: npm run build
+    output_dir: dist
+    index_document: index.html
+domains:
+  - domain: luurikoe.fi
+    type: PRIMARY
+  - domain: www.luurikoe.fi
+    type: ALIAS

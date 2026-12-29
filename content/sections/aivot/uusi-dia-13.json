@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Lue artikkeli",
+    "body": "Etsi aikuisen kanssa tuore uutinen tai artikkeli siitä, miten puhelimet ja ruutuaika vaikuttavat lasten oppimiseen tai koulutuloksiin. Aiheesta on kirjoitettu viime vuosina paljon, koska oppimistulokset ovat heikentyneet monissa maissa, myös Suomessa.\n\nLue artikkeli rauhassa ja mieti sen jälkeen: Mitä artikkelissa väitetään? Kuka sen on kirjoittanut, ja mihin tietoon väitteet perustuvat? Tuntuuko jokin tutulta omasta arjestasi?\n\nKeskustelkaa lopuksi yhdessä, mitä artikkelin pohjalta voisi tehdä toisin kotona tai koulussa. Yksi pieni muutos riittää alkuun.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

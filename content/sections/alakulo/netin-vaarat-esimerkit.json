@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Esimerkkejä netin vaaroista",
+    "body": "Netin vaarat voivat kuulostaa kaukaisilta, mutta niitä sattuu myös Suomessa aivan tavallisille lapsille ja nuorille. Tässä kaksi esimerkkiä.\n\n**1. Vieras pyytää kuvia.** Netissä on aikuisia, jotka esittävät sinun ikäistäsi tai vähän vanhempaa nuorta. Heillä on keksitty nimi ja jonkun toisen kuva. Aluksi he ovat mukavia ja kehuvat, jotta alkaisit luottaa heihin. Sitten he pyytävät sinusta kuvia, usein sellaisia, joissa on vähän vaatteita tai ei vaatteita ollenkaan. Heti kun kuva on lähetetty, sävy muuttuu: huijari uhkaa lähettää kuvan vanhemmillesi, kavereillesi tai koko koululle, ellet maksa rahaa tai lähetä lisää kuvia. Tätä kutsutaan kiristämiseksi, ja se on rikos.\n\n**2. Joku yrittää saada pankkikortin tiedot.** Saat viestin, joka näyttää tulevan pankilta, Postilta tai tutusta pelistä: \"Voitit uuden puhelimen!\", \"Pakettisi odottaa, maksa kahden euron toimitusmaksu\" tai \"Saat ilmaista pelirahaa, kirjaudu tästä\". Linkki vie sivulle, joka näyttää aidolta mutta on huijarin tekemä. Kun sinne kirjoittaa oman tai vanhemman pankkikortin numeron, pankkitunnukset tai salasanan, huijari saa ne ja voi viedä tililtä rahat. Tätä kutsutaan tietojenkalasteluksi.\n\nMuista nämä:\n- Älä avaa viestin linkkiä äläkä anna kortin tietoja, tunnuksia tai salasanoja. Oikea pankki ei koskaan kysy niitä viestillä.\n- Älä maksa kiristäjälle äläkä lähetä lisää kuvia. Kiristäjä ei lopeta, vaikka tottelisit.\n- Ota kuvakaappaus ja kerro heti aikuiselle, vaikka olisit jo ehtinyt lähettää kuvan tai antaa tietoja. Kortin voi sulkea, ja asiasta voi ilmoittaa poliisille.\n\nSinä et ole syyllinen, jos sinua huijataan tai kiristetään. Rikoksen tekee huijari.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

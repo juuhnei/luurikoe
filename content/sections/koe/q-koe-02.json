@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-02",
+      "prompt": "Kuinka monta kertaa päivässä ihmiset ottavat puhelimen käteen keskimäärin tutkimusten mukaan?",
+      "options": [
+        "Noin 10 kertaa",
+        "Noin 100 kertaa",
+        "Noin 1 000 kertaa"
+      ]
+    }
+  ]
+}

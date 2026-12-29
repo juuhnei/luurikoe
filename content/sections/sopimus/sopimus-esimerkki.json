@@ -1,0 +1,12 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "logo": true,
+  "text": {
+    "heading": "Sopimusesimerkki",
+    "body": "Puhelimen käytöstä on helpompi pitää kiinni, kun säännöt on sovittu yhdessä etukäteen eikä niistä tarvitse riidellä joka ilta. Hyvä sopimus ei ole rangaistus vaan yhteinen suunnitelma. Tässä esimerkki puhelinsopimuksesta.\n\n**Ruutuaika ja yö**\n- Arkipäivisin ruutuaikaa on yksi tunti päivässä  kun läksyt on tehty. Puhelimella soittaminen tai esimerkiksi bussilipun käyttö ei vie ruutuaikaa.\n- Koulumatkat ja koulupäivä ovat ilman ruutua.\n- Puhelin laitetaan pois tunti ennen nukkumaanmenoa. Puhelin ei ole yöllä makuuhuoneessa. Herätyskellona käytetään muuta kelloa.\n\n**Luurittomat hetket**\n- Ruokapöydässä ei ole puhelimia, ei lapsilla eikä aikuisilla.\n- Läksyjä tehdessä puhelin on toisessa huoneessa.\n- Kun kaverit ovat kylässä tai ollaan ulkona, puhelin on pääsääntöisesti taskussa.\n\n**Sovellukset, pelit ja raha**\n- Uudet sovellukset ja pelit ladataan yhdessä aikuisen kanssa, ja niiden ikärajoja noudatetaan.\n- Pelien ja sovellusten ilmoitukset ovat pois päältä.\n- Peleihin ei osteta mitään ilman aikuisen lupaa. Pelin oma valuutta on oikeaa rahaa.\n\n**Turvallisuus ja kaverit**\n- Jaan kuvia vain viestien kautta ihmisille, jotka tunnen oikeassa elämässä.\n- En luo omia kanavia esimerkiksi Whatsappiin.\n- En jaa kuvia tai videoita muista ihmisistä ilman lupaa\n- En viestittele tuntemattomille ihmisille.\n- Jos netissä tapahtuu jotain ikävää tai pelottavaa, otan kuvakaappauksen ja kerron aikuiselle. Siitä ei suututa, vaikka olisin itse tehnyt virheen.\n- Aikuisella on lupa katsoa puhelinta, esimerkiksi mitä sovelluksia siellä on. Katsominen tehdään yhdessä eikä salaa.\n\n**Aikuisten lupaukset**\n- Aikuiset kiinnittävät huomiota siihen kuinka paljon itse käyttävät aikaa puhelimella.\n- Aikuiset laskevat puhelimen pois silloin, kun lapsi haluaa kertoa jotain.\n- Aikuiset kysyvät luvan ennen kuin jakavat lapsesta kuvia muille.\n- Aikuiset auttavat ja kuuntelevat jos jokin netissä mietityttää.\n\n**Kun sopimus ei pidä**\n- Jos sovitusta ajasta lipsutaan, seuraavan päivän ruutuaika on lyhyempi. Asiasta puhutaan rauhassa, eikä riitelemällä.\n- Tarvittaessa puhelimen käyttökielto.\n\nSäännöt kannattaa kirjoittaa paperille, allekirjoittaa ja laittaa näkyvälle paikalle. Sopimukseen voi palata myöhemmin uudelleen. Mikä toimi? Mikä oli vaikeaa? Sääntöjä saa muuttaa, kun niitä on ensin kokeiltu.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

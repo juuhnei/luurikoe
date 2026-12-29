@@ -1,0 +1,22 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "text": {
+    "heading": "Mitä tekisit?",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  },
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "tuntematon-viesti",
+      "prompt": "Tuntematon henkilö lähettää sinulle viestin ja pyytää kuvaasi. Mitä teet?",
+      "options": [
+        "Lähetän kuvan, jos hän vaikuttaa mukavalta",
+        "En vastaa ja kerron heti aikuiselle",
+        "Kysyn ensin, kuka hän on"
+      ]
+    }
+  ]
+}

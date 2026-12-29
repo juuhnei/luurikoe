@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Houkuttelevat sovellukset",
+    "body": "Myös puhelimen eri sovellukset kilpailevat keskenään siitä, mikä niistä saa eniten huomiotasi. Pelit haluavat, että ostat niihin lisäosia ja esineitä. Videopalvelut ja sosiaalinen media haluavat, että näet niissä mahdollisimman monta julkaisua ja samalla mahdollisimman monta mainosta.\n\nSiksi sovellukset on rakennettu niin, että lopettaminen on vaikeaa. Video vaihtuu itsestään seuraavaan, sisältöä annetaan loputtomasti ja peli muistuttaa, että palkinto odottaa, jos pelaat kohta lisää. Yhtä sovellusta voi tehdä satoja tai tuhansia ihmisiä, joiden tavoite on saada sinut pysymään ruutujen äärellä mahdollisimman pitkään.\n\nJos sovellusten tekijät voisivat valita, jättäisit kaikki harrastukset, opiskelun ja yöunet pois ja käyttäisit aikasi vain niihin. Sinun kannattaa siis itse päättää, kuinka paljon aikaa annat sovelluksille, sillä ne eivät tee sitä päätöstä puolestasi. Netflixin perustaja Reed Hastings onkin sanonut, että heidän suurin kilpailijansa on käyttäjien uni.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

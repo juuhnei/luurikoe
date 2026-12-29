@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Työkalu vai ajantappaja?",
+    "body": "Puhelin ei ole hyvä eikä paha. Ratkaisevaa on, mihin sitä käytät.\n\n**Työkaluna** puhelin auttaa sinua tekemään jotakin, minkä olit jo päättänyt tehdä: soitat kotiin, sovit kaverin kanssa tapaamisesta, katsot reitin kartasta, näytät bussilipun, otat kuvan tai etsit tietoa läksyihin. Kun asia on hoidettu, laitat puhelimen pois.\n\n**Ajantappajana** puhelin päättää puolestasi. Avaat sen, koska on tylsää, ja selaat videoita tai pelaat, kunnes huomaat, että aikaa on kulunut paljon enemmän kuin piti. Nämä sovellukset on tehty niin, ettei niissä ole loppua.\n\nKysy itseltäsi ennen kuin avaat puhelimen: **mitä olen menossa tekemään?** Jos tiedät vastauksen, käytät työkalua. Jos et tiedä, puhelin on käyttämässä sinua.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

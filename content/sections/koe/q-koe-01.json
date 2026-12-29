@@ -1,0 +1,17 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-01",
+      "prompt": "Miksi monet sovellukset ja pelit ovat ilmaisia?",
+      "options": [
+        "Tekijät haluavat vain ilahduttaa ihmisiä",
+        "Ne tienaavat käyttäjien ajalla ja huomiolla, esimerkiksi mainoksilla",
+        "Valtio maksaa ne",
+        "Ne ovat vielä keskeneräisiä"
+      ]
+    }
+  ]
+}

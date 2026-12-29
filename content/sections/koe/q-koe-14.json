@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-14",
+      "prompt": "Millaiset sisällöt leviävät somessa parhaiten?",
+      "options": [
+        "Rauhalliset ja tarkistetut uutiset",
+        "Sisällöt, jotka suututtavat, pelottavat tai järkyttävät",
+        "Pitkät tieteelliset artikkelit"
+      ]
+    }
+  ]
+}

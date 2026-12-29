@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-12",
+      "prompt": "Milloin tekoälystä on apua oppimisessa?",
+      "options": [
+        "Kun annan sen tehdä kotitehtävät puolestani",
+        "Kun olen ensin yrittänyt itse ja pyydän sitä selittämään asian, jota en ymmärrä",
+        "Kun kopioin sen kirjoittaman tekstin omaksi esseekseni"
+      ]
+    }
+  ]
+}

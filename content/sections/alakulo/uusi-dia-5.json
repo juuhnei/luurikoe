@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Sosiaalisen median vaarat",
+    "body": "Kun julkaiset jotain somessa, et voi enää päättää, kuka sen näkee. Sen voivat nähdä myös täysin vieraat ihmiset, eivät vain kaverisi. Kuvan voi tallentaa, siitä voi ottaa kuvakaappauksen ja sen voi jakaa eteenpäin, vaikka poistaisit sen itse. Mitä enemmän kerrot itsestäsi, sitä helpompi sinut on löytää ja sitä enemmän altistut vaaroille. Koulun nimi, kotikatu, harrastuspaikka tai tieto siitä, että olet yksin kotona, voivat näkyä kuvista, vaikka et kirjoittaisi niitä.\n\nSama koskee kavereitasi. Kun julkaiset kuvan tai videon kaverista, päätät hänen puolestaan, kuka sen näkee. Hauska video voi olla kaverille nolo, ja siitä voi tulla kiusaamisen väline. Älä julkaise siis muista mitään someen.\n\nSomessa kuka tahansa voi esittää ketä tahansa. Kuvan ja nimen voi keksiä, eikä viestin kirjoittaja ole välttämättä se, joka hän sanoo olevansa. Aikuinen voi esittää lasta, ja huijari voi esittää kaveria, julkkista tai yritystä. Älä siis usko mitään vain siksi, että se näkyy puhelimessasi.\n\nMuista nämä:\n\n- Älä kerro netissä tai somessa missä asut, missä käyt koulua tai milloin olet yksin.\n- Älä lähetä kuvia itsestäsi kenellekään, jota et tunne oikeasti.\n- Jos joku pyytää pitämään keskustelunne salaisuutena, se on merkki siitä että keskustelussa on jotain hämärää. Kerro siitä heti aikuiselle.\n- Jos jokin tuntuu oudolta tai pelottavalta, lopeta keskustelu ja kerro aikuiselle. Et ole tehnyt mitään väärää.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

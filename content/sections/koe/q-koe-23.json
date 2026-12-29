@@ -1,0 +1,16 @@
+{
+  "layout": "text",
+  "advance": "auto-after-answer",
+  "extras": [
+    {
+      "type": "choice-question",
+      "id": "koe-23",
+      "prompt": "Näet chat-ryhmässä, että luokkakaveria kiusataan. Mikä on hyvä tapa toimia?",
+      "options": [
+        "Otan kuvakaappauksen ja kerron aikuiselle",
+        "Lähden mukaan, ettei minua kiusattaisi",
+        "En tee mitään, koska asia ei kuulu minulle"
+      ]
+    }
+  ]
+}

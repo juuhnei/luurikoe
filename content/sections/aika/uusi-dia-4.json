@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "Vastauksia",
+    "body": "Lähes kaikissa suosituissa peleissä käytetään samoja keinoja. Kirkkaat värit, iloiset äänet ja välkkyvät palkinnot saavat aivot odottamaan mielihyvää. Päivittäiset palkinnot ja putket, jotka katkeavat, jos jätät yhden päivän välistä, saavat sinut palaamaan peliin joka päivä, vaikka oikeastaan haluaisikaan pelata.\n\nRahaa pyydetään pelin omalla valuutalla, kuten kolikoilla tai timanteilla, jotta et huomaisi, kuinka paljon oikeaa rahaa kulutat. Yllätyslaatikot ja arkut toimivat kuin rahapeliautomaatit: et tiedä etukäteen, mitä saat, ja juuri siksi niitä halutaan avata yhä uudelleen. Monesti peli myös hidastuu tai pysähtyy, ellet maksa tai katso mainosta.\n\nPelit näyttävät myös, mitä kaverit ovat saavuttaneet, ja järjestävät kilpailuja, joissa on kiire ennen määräajan loppumista. Kun tunnistat nämä keinot, pelaaminen voi silti olla hauskaa. Silloin sinä päätät, milloin lopetat, eikä peli.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}

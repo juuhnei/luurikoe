@@ -1,0 +1,11 @@
+{
+  "layout": "text",
+  "advance": "button",
+  "text": {
+    "heading": "2. Aivot",
+    "body": "**\"Kaikki oikeasti arvokas elämässä vaatii vaivannäköä. Uteliaisuus ja halu oppia tekevät tästä työstä kuitenkin vaivatonta.\"**\n\nTässä osiossa opit, mitä puhelin tekee aivoillesi. Aivot ovat kuin lihas: ne vahvistuvat, kun niitä käyttää, ja heikkenevät, kun niitä ei käytä. Nopea viihde ei vaadi aivoilta juuri mitään, ja siksi se tuntuu helpolta.\n\nPuhutaan myös keskittymisestä, unesta, tekoälystä ja siitä, miten ruudulla näkemäsi asiat vaikuttavat mielipiteisiisi huomaamatta.",
+    "size": "m",
+    "bold": false,
+    "align": "left"
+  }
+}
