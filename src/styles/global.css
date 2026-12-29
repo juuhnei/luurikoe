@@ -330,6 +330,22 @@ a.app-title:hover {
   color: var(--correct);
 }
 
+.home-privacy {
+  max-width: 34rem;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.home-privacy summary {
+  cursor: pointer;
+}
+
+.home-privacy p {
+  margin: 0.5rem 0 0;
+}
+
 /* Slide layouts ------------------------------------------------------- */
 .slide {
   display: flex;

@@ -90,6 +90,18 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
       <p className={`home-progress${allDone ? ' all-done' : ''}`}>
         {allDone ? 'Kaikki osiot tehty! 🎉' : `${doneCount} / ${deck.sections.length} osiota tehty`}
       </p>
+      <details className="home-privacy">
+        <summary>Tietosuoja</summary>
+        <p>
+          Luurikoe ei käytä evästeitä, seurantaa eikä mainoksia. Vastauksesi ja edistymisesi
+          tallentuvat vain tämän laitteen selaimeen, eikä niitä lähetetä kenellekään.
+        </p>
+        <p>
+          Tiedot saa pois yhteenvetosivun Aloita alusta ‑painikkeella tai tyhjentämällä selaimen
+          sivustotiedot. Sivuston palvelin käsittelee kävijän IP-osoitetta teknisissä lokeissa,
+          kuten kaikki verkkosivut.
+        </p>
+      </details>
     </div>
   )
 }
