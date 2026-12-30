@@ -1,9 +1,8 @@
-/* Slide editor chrome. The preview inside .editor-preview-frame uses the
-   presentation's own styles from global.css. */
+/* Keep editor controls separate from the presentation inside the preview. */
 :root {
-  --editor-border: #e3dff0;
+  --editor-border: var(--line);
   --editor-panel: #ffffff;
-  --editor-danger: #d64550;
+  --editor-danger: #b6293d;
 }
 
 html,
@@ -21,7 +20,7 @@ body,
   line-height: 1.45;
 }
 
-.editor .btn {
+:is(.editor-topbar, .editor-sidebar, .editor-panel) .btn {
   min-height: 38px;
   padding: 6px 16px;
   font-size: 0.95rem;
@@ -39,22 +38,35 @@ body,
 }
 
 .editor-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.3rem;
   font-weight: 800;
-  color: var(--accent);
+  letter-spacing: -.055em;
+  color: var(--ink);
   text-decoration: none;
   white-space: nowrap;
 }
 
-.editor-deck-title {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--ink-soft);
-  font-size: 0.9rem;
+.editor-brand::before {
+  content: '';
+  width: 28px;
+  height: 32px;
+  background: url('/images/phone-mark.svg') center / contain no-repeat;
 }
 
-.editor-deck-title input {
-  width: 200px;
+.editor-deck-title {
+  max-width: 20ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 5px 12px;
+  border-radius: 999px;
+  color: #733b1d;
+  background: #ffe1cd;
+  font-size: .85rem;
+  font-weight: 650;
 }
 
 .editor-status {
@@ -64,7 +76,7 @@ body,
 }
 
 .editor-status.ok {
-  color: var(--correct);
+  color: #08724f;
 }
 
 .editor-status.error {
@@ -102,7 +114,7 @@ body,
   gap: 8px;
   width: 100%;
   padding: 8px 10px;
-  border: 2px solid transparent;
+  border: 1px solid transparent;
   border-radius: 12px;
   background: transparent;
   color: var(--ink);
@@ -133,8 +145,18 @@ body,
 }
 
 .section-item-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--ink);
   font-size: 1.1rem;
 }
+
+.section-item-icon svg { width: 24px }
+.section-item-meta { white-space: nowrap }
 
 .section-item-title {
   flex: 1;
@@ -195,7 +217,7 @@ body,
   gap: 10px;
   width: 100%;
   padding: 8px 10px;
-  border: 2px solid transparent;
+  border: 1px solid transparent;
   border-radius: 12px;
   background: transparent;
   color: var(--ink);
@@ -270,7 +292,7 @@ body,
   color: var(--editor-danger);
 }
 
-.btn:disabled {
+:is(.editor-topbar, .editor-sidebar, .editor-panel) .btn:disabled {
   opacity: 0.4;
   cursor: not-allowed;
 }
@@ -280,7 +302,8 @@ body,
   display: flex;
   flex-direction: column;
   min-height: 0;
-  background: var(--bg);
+  min-width: 0;
+  background: #eef1f6;
 }
 
 .editor-banner {
@@ -312,7 +335,7 @@ body,
 
 .editor-banner.ok {
   background: #dff5ec;
-  color: var(--correct);
+  color: #08724f;
 }
 
 .editor-banner .btn {
@@ -323,6 +346,7 @@ body,
 
 .editor-preview-toolbar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -335,17 +359,17 @@ body,
 .editor-preview-frame {
   flex: 1;
   overflow: auto;
-  padding: 0 16px 24px;
+  font-size: 18px;
+  line-height: 1.55;
+  background: var(--bg);
 }
 
 .editor-preview-frame.phone {
   width: 100%;
   max-width: 414px;
   margin: 0 auto;
-}
-
-.editor-preview-frame.phone .app {
-  padding-top: 4px;
+  box-shadow: 0 0 0 1px var(--line), var(--shadow-lift);
+  border-radius: 22px 22px 0 0;
 }
 
 /* Properties panel */
@@ -372,11 +396,9 @@ body,
 }
 
 .field-label {
-  font-size: 0.8rem;
   font-weight: 700;
   color: var(--ink-soft);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  font-size: .86rem;
 }
 
 .field-row {
@@ -385,37 +407,37 @@ body,
   gap: 12px;
 }
 
-.editor input[type='text'],
-.editor input:not([type]),
-.editor textarea,
-.editor select {
+.editor-panel input[type='text'],
+.editor-panel input:not([type]),
+.editor-panel textarea,
+.editor-panel select {
   width: 100%;
   padding: 8px 10px;
-  border: 2px solid var(--editor-border);
+  border: 1px solid var(--editor-border);
   border-radius: 10px;
   font: inherit;
   color: var(--ink);
   background: #fff;
 }
 
-.editor input:focus,
-.editor textarea:focus,
-.editor select:focus {
+.editor-panel input:focus,
+.editor-panel textarea:focus,
+.editor-panel select:focus {
   outline: none;
   border-color: var(--accent);
 }
 
-.editor textarea {
+.editor-panel textarea {
   resize: vertical;
 }
 
-.editor textarea.json {
+.editor-panel textarea.json {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.82rem;
   line-height: 1.4;
 }
 
-.editor textarea.json.invalid {
+.editor-panel textarea.json.invalid {
   border-color: var(--editor-danger);
 }
 
@@ -476,7 +498,7 @@ body,
   align-items: center;
   gap: 6px;
   padding: 10px 6px;
-  border: 2px solid var(--editor-border);
+  border: 1px solid var(--editor-border);
   border-radius: 12px;
   background: #fff;
   color: var(--ink);
@@ -577,8 +599,8 @@ details.extras summary {
 /* Narrow windows: stack the three columns. */
 @media (max-width: 1000px) {
   .editor {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto minmax(400px, auto) auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto max(480px, 75vh) auto;
     height: auto;
   }
 
@@ -598,5 +620,20 @@ details.extras summary {
   .editor-panel {
     border-left: none;
     border-top: 1px solid var(--editor-border);
+  }
+}
+
+@media print {
+  .editor-topbar, .editor-sidebar, .editor-panel,
+  .editor-preview-toolbar, .editor-banner { display: none }
+  .editor, .editor-preview, .editor-preview-frame, .editor-preview-frame.phone {
+    display: block;
+    height: auto;
+    max-width: none;
+    overflow: visible;
+    background: white;
+    box-shadow: none;
+    container-type: normal;
+    font-size: inherit;
   }
 }

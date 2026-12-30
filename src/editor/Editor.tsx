@@ -17,7 +17,9 @@ import type {
 } from '../content/types'
 import { validateDeck } from '../content/validate'
 import type { Problem } from '../content/validate'
+import { HomeHeader, SlideHeader } from '../components/WorkbookHeader'
 import { HomeView } from '../components/HomeView'
+import { SectionIcon } from '../components/SectionIcon'
 import { ScreenView } from '../components/ScreenView'
 import { AnswersProvider } from '../state/AnswersContext'
 import { ProgressProvider } from '../state/ProgressContext'
@@ -521,9 +523,9 @@ export function Editor() {
     <div className="editor">
       <header className="editor-topbar">
         <a className="editor-brand" href="/" title="Avaa esitys">
-          📱 Luurikoe
+          Luurikoe
         </a>
-        <span className="editor-deck-title">{draft.title}</span>
+        <span className="editor-deck-title">{draft.title === 'Luurikoe' ? 'Diaeditori' : draft.title}</span>
         <span className={`editor-status ${status.kind}${dirty ? ' dirty' : ''}`} role="status">
           {statusText}
         </span>
@@ -554,7 +556,11 @@ export function Editor() {
             className={`tree-home${sel.kind === 'home' ? ' active' : ''}`}
             onClick={() => setSelection({ kind: 'home' })}
           >
-            🏠 Etusivu
+            <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
+              <path d="M3 10 12 3l9 7v11h-7v-7h-4v7H3Z" />
+            </svg>
+            Etusivu
           </button>
           {draft.sections.map((sec, s) => (
             <div className="tree-section" key={s}>
@@ -564,7 +570,7 @@ export function Editor() {
                 onClick={() => setSelection({ kind: 'section', s })}
               >
                 <span className="section-item-icon" aria-hidden="true">
-                  {sec.icon || '📘'}
+                  <SectionIcon icon={sec.icon} />
                 </span>
                 <span className="section-item-title">{sec.title || sec.id}</span>
                 <span className="section-item-meta">
@@ -660,11 +666,22 @@ export function Editor() {
         <div className={`editor-preview-frame ${previewWidth}`}>
           <AnswersProvider>
             <ProgressProvider persist={false}>
-              <div className="app">
+              <div className={sel.kind === 'slide' ? 'app' : 'app workbook'}>
+                {sel.kind === 'slide' && screen && section ? (
+                  <SlideHeader
+                    title={draft.title}
+                    section={section}
+                    index={sel.i}
+                    onHome={() => setSelection({ kind: 'home' })}
+                  />
+                ) : (
+                  <HomeHeader deck={draft} />
+                )}
                 {sel.kind === 'slide' && screen && section ? (
                   <ScreenView
                     key={`${sel.s}/${sel.i}`}
                     screen={screen}
+                    contract={section.kind === 'contract'}
                     isFirst={sel.i === 0}
                     isLast={sel.i === section.screens.length - 1}
                     onNext={() =>

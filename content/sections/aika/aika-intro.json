@@ -3,7 +3,7 @@
   "advance": "button",
   "text": {
     "heading": "1. Aika",
-    "body": "**\"Puhelin on suunniteltu viemään mahdollisimman paljon sinun aikaasi.\"**\n\nTässä osiossa opit, miksi puhelin on niin vaikea laskea kädestä. Se ei ole sattumaa eikä puhelimen omistajan heikkoutta: puhelimet ja sovellukset on suunniteltu tarkoituksella niin, että niiden käyttöä on vaikea lopettaa.\n\nKun tiedät, millä keinoilla huomiotasi tavoitellaan, huomaat ne itsekin ja voit päättää, kuinka paljon aikaa oikeasti haluat antaa ruudulle.",
+    "body": "**\"Puhelin on suunniteltu viemään mahdollisimman paljon sinun aikaasi.\"**\n\nTässä osiossa opit, miksi puhelin on niin vaikea laskea kädestä. Se ei ole sattumaa eikä puhelimen omistajan heikkoutta: **puhelimet ja sovellukset on suunniteltu tarkoituksella niin, että niiden käyttöä on vaikea lopettaa**.\n\nKun tiedät, millä keinoilla huomiotasi tavoitellaan, huomaat ne itsekin ja voit päättää, kuinka paljon aikaa oikeasti haluat antaa ruudulle.",
     "size": "m",
     "bold": false,
     "align": "left"

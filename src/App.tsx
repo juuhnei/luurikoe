@@ -5,7 +5,7 @@ import { ProgressProvider, useProgress } from './state/ProgressContext'
 import { parseRoute, routeHash } from './routes'
 import type { Route } from './routes'
 import { HomeView } from './components/HomeView'
-import { ProgressBar } from './components/ProgressBar'
+import { HomeHeader, SlideHeader } from './components/WorkbookHeader'
 import { ScreenView } from './components/ScreenView'
 
 export default function App() {
@@ -71,17 +71,9 @@ function Presentation() {
   )
 
   if (route.kind === 'home') {
-    const done = deck.sections.filter((section) => progress.completed[section.id]).length
-    const total = deck.sections.length
     return (
       <div className="app workbook">
-        <header className="app-header no-print">
-          <h1 className="app-title">{deck.title}</h1>
-          <div className="course-progress">
-            <progress value={done} max={total || 1} aria-label="Edistyminen" />
-            {done === total && total > 0 ? 'Kaikki osiot tehty! 🎉' : `${done} / ${total} osiota tehty`}
-          </div>
-        </header>
+        <HomeHeader deck={deck} />
         <main>
           <HomeView deck={deck} onOpen={openSection} />
         </main>
@@ -111,23 +103,9 @@ function Presentation() {
 
   return (
     <div className="app">
-      <header className="app-header no-print">
-        <a
-          className="app-title"
-          href="#/"
-          onClick={(e) => {
-            e.preventDefault()
-            goHome()
-          }}
-        >
-          {deck.title}
-        </a>
-        <span className="section-crumb">
-          {section.title}
-        </span>
-        <ProgressBar index={route.index} total={total} />
+      <SlideHeader title={deck.title} section={section} index={route.index} onHome={goHome}>
         <EditorLink />
-      </header>
+      </SlideHeader>
       <main>
         <ScreenView
           key={`${section.id}/${route.index}`}

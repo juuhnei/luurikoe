@@ -106,6 +106,18 @@ describe('Editor', () => {
     expect(saveButton().disabled).toBe(true)
   })
 
+  it('keeps the presentation header and navigation in the phone preview', () => {
+    click(buttonWithText('Puhelin'))
+    const frame = $('.editor-preview-frame.phone')!
+    expect(frame.querySelector('.workbook .app-title')?.textContent).toBe(deck.title)
+    expect(frame.querySelector('progress')?.max).toBe(deck.sections.length)
+    click(frame.querySelector('.section-card'))
+    expect(frame.querySelector('.section-crumb')?.textContent).toBe(deck.sections[0].title)
+    expect(frame.querySelectorAll('.progress-seg')).toHaveLength(deck.sections[0].screens.length)
+    click(frame.querySelector('a.app-title'))
+    expect(frame.querySelector('.workbook .home')).not.toBeNull()
+  })
+
   it('previews slide edits live and saves the whole deck as sections', async () => {
     click(container.querySelectorAll('.slide-item')[0])
     const original = deck.sections[0].screens[0]

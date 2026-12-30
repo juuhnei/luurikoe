@@ -1,3 +1,4 @@
+import { SectionIcon } from './SectionIcon'
 import type { CSSProperties } from 'react'
 import type { Deck, Section, SectionKind } from '../content/types'
 import { useProgress } from '../state/ProgressContext'
@@ -21,10 +22,6 @@ export function groupSections(sections: Section[]): Group[] {
     groups.find((g) => g.kind === kind)!.sections.push(section)
   }
   return groups.filter((g) => g.sections.length > 0)
-}
-
-const illustrations: Record<string, string> = {
-  '⏰': 'clock', '🧠': 'brain', '🌧️': 'cloud', '💪': 'rocket', '📝': 'exam', '🤝': 'contract',
 }
 
 function Arrow() {
@@ -92,12 +89,7 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
                       aria-hidden="true"
                       style={{ '--read': `${read}%` } as CSSProperties}
                     >
-                      {section.icon && illustrations[section.icon] ? (
-                        <svg viewBox="0 0 110 96" fill="none" stroke="currentColor"
-                          strokeWidth="3.3" strokeLinecap="round" strokeLinejoin="round">
-                          <use href={`/images/lessons.svg#${illustrations[section.icon]}`} />
-                        </svg>
-                      ) : section.icon ?? '📘'}
+                      <SectionIcon icon={section.icon} />
                     </span>
                     <span className="section-body">
                       <span className="section-title">
