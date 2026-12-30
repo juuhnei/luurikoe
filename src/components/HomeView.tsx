@@ -120,6 +120,11 @@ export function HomeView({ deck, onOpen }: { deck: Deck; onOpen: (sectionId: str
           </ol>
         </section>
       ))}
+      <p className="home-feedback">
+        Luurikoe on julkaistu ilmaiseksi yleiseen käyttöön. Jos sinulla on palautetta tai ideoita
+        sisällön parantamiseksi, laita viestiä:{' '}
+        <a href="mailto:juhani.rantaniemi@gmail.com">juhani.rantaniemi@gmail.com</a>
+      </p>
       <details className="home-privacy">
         <summary>Tietosuoja</summary>
         <p>

@@ -99,7 +99,7 @@ progress::-moz-progress-bar { background: var(--accent) }
   gap: 24px 20px;
 }
 
-.home-intro, .home-group-study, .home-privacy { grid-column: 1 / -1 }
+.home-intro, .home-group-study, .home-feedback, .home-privacy { grid-column: 1 / -1 }
 .home-intro {
   position: relative;
   overflow: hidden;

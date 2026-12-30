@@ -463,12 +463,17 @@ a.app-title {
   color: #0b7a52;
 }
 
+.home-feedback,
 .home-privacy {
   max-width: 34rem;
   margin: 0 auto;
   text-align: center;
   font-size: 0.85rem;
   color: var(--ink-soft);
+}
+
+.home-feedback a {
+  color: inherit;
 }
 
 .home-privacy summary {
